@@ -1,4 +1,4 @@
-WIP below
+This wiki is an incomplete WIP
 
 # **Installing Wasabee**
 
