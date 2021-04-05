@@ -1,6 +1,23 @@
 Someone will fill this in soon.
 
-* Install
+Installing Wasabee
+
+The Wasabee team recommends using Chrome as the browser for anything Wasabee related.  Chrome is the ONLY browser that is known to fully support all features.  Wasabee relies upon IITC-CE in order to function. Regardless of platform, you must have already installed IITC-CE from [https://iitc.app/](https://iitc.app/) in order to use Wasabee.
+
+Desktop:
+
+Navigate to [https://am.wasabee.rocks/static/prod/wasabee.user.js](https://am.wasabee.rocks/static/prod/wasabee.user.js) and you will see the install screen. Click the install button to proceed.  Once Wasabee is installed you will need to refresh (F5) the intel page in order to see and interact with Wasabee.
+
+Android Mobile:
+
+Navigate to [https://am.wasabee.rocks/static/prod/wasabee.user.js](https://am.wasabee.rocks/static/prod/wasabee.user.js) and select the IITC-CE app in the program selection menu. From there you will be asked if you want to install. Click okay. IITC should automatically reload. If not, please manually reload from the menu.
+
+iOS Mobile:
+
+Please see this tutorial video on how to install Wasabee on iOS devices: [https://www.youtube.com/watch?v=UTNW6w1WCqk&list=PLyku9nmtwrADKQM9_EZk7NYbZXVOrBhXa&index=2&t=4s&ab_channel=ScotBontrager](https://www.youtube.com/watch?v=UTNW6w1WCqk&list=PLyku9nmtwrADKQM9_EZk7NYbZXVOrBhXa&index=2&t=4s&ab_channel=ScotBontrager)
+
+
+
 
 * Basic Usage
 ** drawing a field using quickdraw
