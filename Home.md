@@ -33,7 +33,7 @@ Please see this tutorial video on how to install Wasabee on iOS devices: [https:
 *** self-block detection
 *** disabling blocker layer for performance
 
-** setting link color
+[Setting Link Color](https://github.com/wasabee-project/Wasabee-IITC/wiki/Changing-Link-Color)
 
 ** using the links dialog
 
