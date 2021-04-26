@@ -27,7 +27,7 @@ and click the little arrow icon between the 2 portal names. Once you do that, th
 
 ![Color picker dialog window](https://www.alteredrealitymag.com/wasabee/colorpicker.png)
 
-The color picker is a small window with a few predefine colors, and the word 'other'. If you don't like the predefined colors, click on 'other' and it'll open a pallet mixer window.
+The color picker is a small window with a few predefined colors, and the word 'other'. If you don't like the predefined colors, click on 'other' and it'll open a pallete mixer window.
 
 ![Other](https://www.alteredrealitymag.com/wasabee/other.png)
 
