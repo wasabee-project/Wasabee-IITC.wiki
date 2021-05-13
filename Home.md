@@ -1,77 +1,88 @@
-This wiki is an incomplete WIP
+> This wiki is an incomplete WIP
 
-# **Installing Wasabee**
+# Installing Wasabee
 
-### NOTE: The Wasabee team recommends using Chrome as the browser for anything Wasabee related.  Chrome is the ONLY browser that is known to fully support all features.  Wasabee relies upon IITC-CE in order to function. Regardless of platform, you must have already installed IITC-CE from [https://iitc.app/](https://iitc.app/) in order to use Wasabee.
+> The Wasabee team recommends using Chrome as the browser for anything Wasabee related.  Chrome is the ONLY browser that is known to fully support all features.  Wasabee relies upon IITC-CE in order to function. Regardless of platform, you must have already installed IITC-CE from [https://iitc.app/](https://iitc.app/) in order to use Wasabee.
 
-## Desktop:
+## Desktop
 
-Navigate to [https://am.wasabee.rocks/static/prod/wasabee.user.js](https://am.wasabee.rocks/static/prod/wasabee.user.js) and you will see the install screen. Click the install button to proceed.  Once Wasabee is installed you will need to refresh (F5) the intel page in order to see and interact with Wasabee.
+Navigate to [https://am.wasabee.rocks/static/prod/wasabee.user.js](https://am.wasabee.rocks/static/prod/wasabee.user.js) and you will see the install screen. Click the install button to proceed. Once Wasabee is installed you will need to refresh (F5) the intel page in order to see and interact with Wasabee.
 
-## Android Mobile:
+## Android Mobile
 
 Navigate to [https://am.wasabee.rocks/static/prod/wasabee.user.js](https://am.wasabee.rocks/static/prod/wasabee.user.js) and select the IITC-CE app in the program selection menu. From there you will be asked if you want to install. Click okay. IITC should automatically reload. If not, please manually reload from the menu.
 
-## iOS Mobile:
+## iOS Mobile
 
-Please see this tutorial video on how to install Wasabee on iOS devices: [https://www.youtube.com/watch?v=UTNW6w1WCqk&list=PLyku9nmtwrADKQM9_EZk7NYbZXVOrBhXa&index=2&t=4s&ab_channel=ScotBontrager](https://www.youtube.com/watch?v=UTNW6w1WCqk&list=PLyku9nmtwrADKQM9_EZk7NYbZXVOrBhXa&index=2&t=4s&ab_channel=ScotBontrager)
+Please see this tutorial video on how to install Wasabee on iOS devices: [https://www.youtube.com/watch?v=UTNW6w1WCqk](https://www.youtube.com/watch?v=UTNW6w1WCqk)
 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=UTNW6w1WCqk
+" target="_blank"><img src="http://img.youtube.com/vi/UTNW6w1WCqk/0.jpg" 
+alt="Tutorial for installing Wasabee on iOS" border="10" /></a>
 
+# Verifying installation
 
+When Wasabee is active your screen will show a upper left vertical toolbar with five buttons.
 
-* Basic Usage
-** drawing a field using quickdraw
-*** modes
-*** guides
-** autodraws
-*** various types
-*** how to use madrid
-** the link dialog if you are a recovered smurf used to reswue
+> TODO: insert image of the Wasabee toolbar with the five buttons.
 
-** blockers
-*** cached / reset
-*** self-block detection
-*** disabling blocker layer for performance
+In IITC's link section you can activate **About Wasabee** to open the **About Wasabee** dialog window, telling you the current version of Wasabee-IITC installed..
 
-[Setting Link Color](https://github.com/wasabee-project/Wasabee-IITC/wiki/Changing-Link-Color)
+# Basic Usage
 
-** using the links dialog
+- Drawing fields using [Quick Draw Layers](../Quick-Draw), covering modes to toggle between anchor-spine / link mode and seeing visual link guides.
 
-** markers
-*** types
-*** state (pending/assigned/ack/complete)
-*** markers dialog
+- Autodraws
+  - various types
+  - how to use madrid
+  - the link dialog if you are a recovered smurf used to reswue
 
-** the checklist
-*** setting order
+- Blockers
+  - cached / reset
+  - self-block detection
+  - disabling blocker layer for performance
 
-* Using the server
-** logging in
+- [Setting Link Color](../Changing-Link-Color)
 
-** pushing ops to server
-*** updating
-*** multiple-editor communication, rebase, etc...
-*** don't forget to push/update after a change
+- Using the links dialog
 
-** teams
-*** creating a team
-*** adding agents to teams (must be in W first)
-*** join link token (recommended method for most situations)
-*** squads
+- Markers
+  - types
+  - state (pending/assigned/ack/complete)
+  - markers dialog
 
-** permissions
-*** giving a team permission to your op
-*** read / write / assigned-only
+- The Checklist
+  - setting order
 
-** assignments
-*** gotta push the op to the server first
-*** gotta give teams permission second
-*** assign via checklist or markers dialog
-*** marking state (pending/assigned/ack/completed)
+# Advanced Usage for Operations
 
-** Agent location
-*** send location via : (in order of preference) the mobile client, the IITC plugin, webui, telegram
-*** displaying agent location
+- Using the server
+  - logging in
 
-** firebase real-time updates
-*** IITC plugin and mobile app should update automatically when a change is pushed
+- Pushing ops to server
+  - updating
+  - multiple-editor communication, rebase, etc...
+  - don't forget to push/update after a change
+
+- Teams
+  - creating a team
+  - adding agents to teams (must be in W first)
+  - join link token (recommended method for most situations)
+  - squads
+
+- Permissions
+  - giving a team permission to your op
+  - read / write / assigned-only
+
+- Assignments
+  - gotta push the op to the server first
+  - gotta give teams permission second
+  - assign via checklist or markers dialog
+  - marking state (pending/assigned/ack/completed)
+
+- Agent location
+  - send location via : (in order of preference) the mobile client, the IITC plugin, webui, telegram
+  - displaying agent location
+
+- Firebase real-time updates
+  - IITC plugin and mobile app should update automatically when a change is pushed
