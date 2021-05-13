@@ -22,13 +22,26 @@ alt="Tutorial for installing Wasabee on iOS" border="10" /></a>
 
 # Verifying installation
 
-When Wasabee is active your screen will show a upper left vertical toolbar with five buttons.
+When Wasabee is active your screen will show a upper left vertical toolbar with the five Wasabee buttons.
 
-> TODO: insert image of the Wasabee toolbar with the five buttons.
+> TODO: Insert image illustrating the Wasabee toolbar with the five buttons.
 
 In IITC's link section you can activate **About Wasabee** to open the **About Wasabee** dialog window, telling you the current version of Wasabee-IITC installed..
 
+> TODO: Insert image illustrating About Wasabee dialog.
+
+# The Toolbar buttons
+
+Button | Name | Description 
+-------|------|-----
+<img width="28px" style="vertical-align: top;" src="https://github.com/wasabee-project/Wasabee-IITC/blob/master/src/code/images/toolbar_wasabeebutton_out.svg"/> | Wasabee | Main menu controlling server access, available operations and Settings dialog.
+<img width="28px" style="vertical-align: top;" src="https://github.com/wasabee-project/Wasabee-IITC/blob/master/src/code/images/toolbar_viewOps.svg"/> | Operation | Allow you to control the active operation.
+<img width="28px" style="vertical-align: top;" src="https://github.com/wasabee-project/Wasabee-IITC/blob/master/src/code/images/toolbar_quickdraw.svg"/> | [Quick Draw Layers](Quick-Draw) | Allow to quickly draw Herringbone fields (two anchors and spines) or individual links.
+<img width="28px" style="vertical-align: top;" src="https://github.com/wasabee-project/Wasabee-IITC/blob/master/src/code/images/toolbar_addlinks.png"/> | Links | Access to Add Links dialog and Auto-Draw (fields) dialog.
+<img width="28px" style="vertical-align: top;" src="https://github.com/wasabee-project/Wasabee-IITC/blob/master/src/code/images/toolbar_addMarkers.png"/> | Markers | Set and edit markers.
+
 # Basic Usage
+
 
 - Drawing fields using [Quick Draw Layers](Quick-Draw), covering modes to toggle between anchor-spine / link mode and seeing visual link guides.
 
