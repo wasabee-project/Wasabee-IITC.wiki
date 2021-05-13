@@ -1,6 +1,6 @@
 ## Keyboard Shortcuts
 
-Shortcut  | Mode       | Description
+Shortcut  | Tool       | Description
 --------- | -----------|--------------
 M         | Quick Draw | Changes mode (fields / links) in Quick Draw Layers.
 G         | Quick Draw | Toggles visual guide lines when drawing using Quick Draw Layers. Simply showing a convenient visual line following your mouse cursor.
