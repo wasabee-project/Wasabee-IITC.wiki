@@ -1,5 +1,7 @@
 ## <img width="36px" style="vertical-align: top;" src="https://github.com/wasabee-project/Wasabee-IITC/blob/master/src/code/images/toolbar_quickdraw.svg"/> Quick Draw
 
+_User guide apply for working in PC browser._
+
 ### To quickly draw anchor/spine fields
 
 1. Activate <img width="26px" style="vertical-align: top;" src="https://github.com/wasabee-project/Wasabee-IITC/blob/master/src/code/images/toolbar_quickdraw.svg"/> **Quick Draw Layers** button to start *quick draw mode*. 
