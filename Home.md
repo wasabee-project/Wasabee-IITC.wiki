@@ -30,7 +30,7 @@ In IITC's link section you can activate **About Wasabee** to open the **About Wa
 
 # Basic Usage
 
-- Drawing fields using [Quick Draw Layers](../Quick-Draw), covering modes to toggle between anchor-spine / link mode and seeing visual link guides.
+- Drawing fields using [Quick Draw Layers](Quick-Draw), covering modes to toggle between anchor-spine / link mode and seeing visual link guides.
 
 - Autodraws
   - various types
@@ -42,7 +42,7 @@ In IITC's link section you can activate **About Wasabee** to open the **About Wa
   - self-block detection
   - disabling blocker layer for performance
 
-- [Setting Link Color](../Changing-Link-Color)
+- [Setting Link Color](Changing-Link-Color)
 
 - Using the links dialog
 
