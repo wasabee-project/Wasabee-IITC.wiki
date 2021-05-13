@@ -1,8 +1,8 @@
-## <img style="width:36px; vertical-align: top;" src="https://github.com/wasabee-project/Wasabee-IITC/blob/master/src/code/images/toolbar_quickdraw.svg"/> Quick Draw
+## <img width="36px" style="vertical-align: top;" src="https://github.com/wasabee-project/Wasabee-IITC/blob/master/src/code/images/toolbar_quickdraw.svg"/> Quick Draw
 
 ### To quickly draw anchor/spine fields
 
-1. Activate <img style="width:26px; vertical-align: top;" src="quick-draw-fields.svg"/> **Quick Draw Layers** button to start *quick draw mode*. 
+1. Activate <img width="26px" style="vertical-align: top;" src="https://github.com/wasabee-project/Wasabee-IITC/blob/master/src/code/images/toolbar_quickdraw.svg"/> **Quick Draw Layers** button to start *quick draw mode*. 
 2. Look at the mouse tooltip and ensure it says <span style="color:white; background:rgba(30,130,76,0.60)">**Click the first anchor portal**</span>. Press **M** key to toggle between modes.
 3. In the map, select the first anchor portal in your field. Notice the mouse tooltip changes to <span style="color:white; background:rgba(30,130,76,0.60)">**Click the second anchor portal**</span>.
 4. In the map, select the second anchor portal in your field. Notice the mouse tooltip changes to <span style="color:white; background:rgba(30,130,76,0.60)">**Click a spine portal to draw field**</span>.
@@ -13,7 +13,7 @@
 
 ### To quickly draw arbitrary/individual links 
 
-1. Activate <img style="width:26px; vertical-align: top;" src="quick-draw-fields.svg"/> **Quick Draw Layers** button to start *quick draw mode*.
+1. Activate <img width="26px" style="vertical-align: top;" src="https://github.com/wasabee-project/Wasabee-IITC/blob/master/src/code/images/toolbar_quickdraw.svg"/> **Quick Draw Layers** button to start *quick draw mode*.
 2. Look at the mouse tooltip and ensure it says <span style="color:white; background:rgba(30,130,76,0.60)">**Click first portal**</span>. Press **M** key to toggle modes.
 3. In the map, select the first portal in your link. Notice the mouse tooltip changes to <span style="color:white; background:rgba(30,130,76,0.60)">**Click next portal**</span>.
 4. In the map, select the next portal and the follow with any other portals in your link sequence.
