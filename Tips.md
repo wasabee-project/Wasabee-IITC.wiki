@@ -32,13 +32,13 @@ This is a full list of tips that can be seen when logging in to Wasabee.
 
 > If you are using firefox, you should be aware that there are many issues with how that browser handles many of the features of Wasabee. Issues will be handled as possible, but for the best experience you are advised to move to Chrome.
 
-> If you are enjoying the project, please '<a href=\"https://paypal.me/pools/c/8osG170xBE\" target=\"_blank\">click here<\/a>' and make a small donation.
+> If you are enjoying the project, please [click here](https://paypal.me/pools/c/8osG170xBE) and make a small donation.
 
 > Some fields take a while to calculate. After pressing draw, please be patient.
 
 > Disclaimer:  Full functionality requires  iitc-ce v0.30 or newer found at iitc.app. Most features are backwards compatible, but not all are. As always no guarantees. Chrome is the recommended browser.
 
-> Have you found an issue or want to suggest a feature? Consider joining our telegram testers group '<a href=\"https://t.me/joinchat/PQGX2xo17HW3TLrANBPA3g\" target=\"_blank\">here<\/a>' or submit a request '<a href=\"https://forms.gle/3jsSHhtJyMv3cpwL9\" target=\"_blank\">here<\/a>'.
+> Have you found an issue or want to suggest a feature? Consider joining our telegram testers group found [here](https://t.me/joinchat/PQGX2xo17HW3TLrANBPA3g\) or addign to our feature request form found [here](https://forms.gle/3jsSHhtJyMv3cpwL9\)
 
 > You can have multiple separate operations in Wasabee. To create a new OP, make sure you are signed in then click the bee>New Op>AddNew Op and then create a name and click okay. To switch between OPS simply click menu>Ops and use the pulldown menu to switch between any existing OPS.
 
