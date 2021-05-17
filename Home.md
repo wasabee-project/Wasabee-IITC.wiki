@@ -4,6 +4,7 @@
 
 > The Wasabee team recommends using Chrome as the browser for anything Wasabee related.  Chrome is the ONLY browser that is known to fully support all features.  Wasabee relies upon IITC-CE in order to function. Regardless of platform, you must have already installed IITC-CE from [https://iitc.app/](https://iitc.app/) in order to use Wasabee.
 
+
 > If your .rocks email is different than the email you use for intel, you need to use OneTimeToken for Wasabee login. The token can be found on the settings page on your regional server.
 
 ## Desktop
