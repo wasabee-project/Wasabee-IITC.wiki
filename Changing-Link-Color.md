@@ -2,7 +2,7 @@ When you start a new op, you can pick the color which all the links and pins wil
 
 But what if you want to change the color of a few of the links? 
 
-There are 2 ways to do this. 
+There are four ways to do this. 
 
 The first requires you to click on the link itself on the map, the second allows you to change the color on the check list.
 ![Link on IITC](https://alteredrealitymag.com/wasabee/link.png)
@@ -34,3 +34,7 @@ The color picker is a small window with a few predefined colors, and the word 'o
 ![Color pallet window](https://www.alteredrealitymag.com/wasabee/colorpallet.png)
 
 Wasabee will dynamically change the link color to whatever color you click on, either in the predefined colors or the mixer, there is no need to say accept or okay - and if you don't like the color once you see it on the map, just choose another one.
+
+The third method is available while using quickdraw.  Simply click change color in the quick draw menu.
+
+The final method can be found in the zones dialog.  Simply open Operation Settings, click zones, then click the paintbrush, select the zone you wish to operate on, then choose a color.
