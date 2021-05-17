@@ -38,7 +38,7 @@ This is a full list of tips that can be seen when logging in to Wasabee.
 
 > Disclaimer:  Full functionality requires  iitc-ce v0.30 or newer found at iitc.app. Most features are backwards compatible, but not all are. As always no guarantees. Chrome is the recommended browser.
 
-> Have you found an issue or want to suggest a feature? Consider joining our telegram testers group found [here](https://t.me/joinchat/PQGX2xo17HW3TLrANBPA3g) or adding to our feature request form found [here](https://forms.gle/3jsSHhtJyMv3cpwL9)
+> Have you found an issue or want to suggest a feature? Consider joining our telegram tech support group found [here](https://t.me/joinchat/PQGX2xo17HW3TLrANBPA3g) or adding to our feature request form found [here](https://forms.gle/3jsSHhtJyMv3cpwL9)
 
 > You can have multiple separate operations in Wasabee. To create a new OP, make sure you are signed in then click the bee>New Op>AddNew Op and then create a name and click okay. To switch between OPS simply click menu>Ops and use the pulldown menu to switch between any existing OPS.
 
