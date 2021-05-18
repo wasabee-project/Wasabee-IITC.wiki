@@ -36,7 +36,9 @@ The color picker is a small window with a few predefined colors, and the word 'o
 Wasabee will dynamically change the link color to whatever color you click on, either in the predefined colors or the mixer, there is no need to say accept or okay - and if you don't like the color once you see it on the map, just choose another one.
 
 The third method is available while using quickdraw.  Simply click change color in the quick draw menu.
+
 ![](https://cdn2.wasabee.rocks/img/wiki/QD_color_change.png)
 
 The final method can be found in the zones dialog.  Simply open Operation Settings, click zones, then click the paintbrush, select the zone you wish to operate on, then choose a color.
+
 ![](https://cdn2.wasabee.rocks/img/wiki/Zone_color_change.png)
