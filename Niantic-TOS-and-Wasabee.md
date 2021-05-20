@@ -1,5 +1,5 @@
 # Niantic TOS: # 
-***
+
 From [Niantic TOS](https://nianticlabs.com/terms/en/) Last Updated on 15 May 2019.
 
 > 6 Conduct, General Prohibitions, and Niantic’s Enforcement Rights
@@ -9,7 +9,7 @@ From [Niantic TOS](https://nianticlabs.com/terms/en/) Last Updated on 15 May 201
 >     extract, scrape, or index the Services or Content (including information about users or gameplay) ...
 
 # IITC: CE #
-***
+
 > This site and the scripts are not officially affiliated with Ingress or Niantic Labs. Using these scripts is likely to be considered against the Ingress Terms of Service. Any use is at your own risk. >
 
 IITC posts this at the bottom of each page on the website to cover themselves.  
@@ -24,11 +24,11 @@ When Andrew Krug was the Community Manager, he answered MANY AMA questions.  The
 
 
 # Wasabee #
-***
+
 Wasabee Developers have been VERY Careful to make sure Wasabee utilizes Only the data which is sent to your computer from Niantic utilizing the site [https://intel.ingress.com](https://intel.ingress.com).  Anything within Wasabee which may come under scrutiny vs the TOS will be referenced in those Specific areas, and full explanations to current actual processes will be included.  
 
 IF Anyone has Any questions, Feel free to reach out to the team utilizing the [Bug Report and Feature Request Form](https://forms.gle/3jsSHhtJyMv3cpwL9).  
 
 ### Disclaimer ###
-***
+
 *Everything stated is the opinion of the Wasabee Support personel, and have not been checked for legal precedence in any jurisdiction 
