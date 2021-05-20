@@ -38,7 +38,7 @@ In IITC's link section you can activate **About Wasabee** to open the **About Wa
 Button | Name | Description 
 -------|------|-----
 <img width="28px" style="vertical-align: top;" src="https://github.com/wasabee-project/Wasabee-IITC/blob/master/src/code/images/toolbar_wasabeebutton_out.svg"/> | Wasabee | Main menu controlling server access, available operations and Settings dialog.
-<img width="28px" style="vertical-align: top;" src="https://github.com/wasabee-project/Wasabee-IITC/blob/master/src/code/images/toolbar_viewOps.svg"/> | Operation | Allow you to control the active operation.
+<img width="28px" style="vertical-align: top;" src="https://github.com/wasabee-project/Wasabee-IITC/blob/master/src/code/images/toolbar_viewOps.svg"/> | [Operation](https://github.com/wasabee-project/Wasabee-IITC/wiki/Operation)| Allow you to control the active operation.
 <img width="28px" style="vertical-align: top;" src="https://github.com/wasabee-project/Wasabee-IITC/blob/master/src/code/images/toolbar_quickdraw.svg"/> | [Quick Draw Layers](Quick-Draw) | Allow to quickly draw Herringbone fields (two anchors and spines) or individual links.
 <img width="28px" style="vertical-align: top;" src="https://github.com/wasabee-project/Wasabee-IITC/blob/master/src/code/images/toolbar_addlinks.svg"/> | Links | Access to Add Links dialog and Auto-Draw (fields) dialog.
 <img width="28px" style="vertical-align: top;" src="https://github.com/wasabee-project/Wasabee-IITC/blob/master/src/code/images/toolbar_addMarkers.svg"/> | Markers | Set and edit markers.
