@@ -1,3 +1,6 @@
+Data used by Wasabee is Only obtained by utilizing the [https://intel.ingress.com](https://intel.ingress.com) website.  Wasabee may be against the TOS, and of course, use at your own risk.  That being said, Please read the rest of the page.  
+
+
 # Niantic TOS: # 
 
 From [Niantic TOS](https://nianticlabs.com/terms/en/) Last Updated on 15 May 2019.
