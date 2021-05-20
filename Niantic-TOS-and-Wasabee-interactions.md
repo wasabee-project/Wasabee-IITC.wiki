@@ -1,4 +1,4 @@
-# Niantic TOS:# 
+# Niantic TOS: # 
 ***
 From [Niantic TOS](https://nianticlabs.com/terms/en/) Last Updated on 15 May 2019.
 
