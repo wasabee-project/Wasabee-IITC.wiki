@@ -8,13 +8,13 @@ From [Niantic TOS](https://nianticlabs.com/terms/en/) Last Updated on 15 May 201
 >     collect, store or share any personally identifiable information of other users from the Services without their express permission;
 >     extract, scrape, or index the Services or Content (including information about users or gameplay) ...
 
-#IITC: CE #
+# IITC: CE #
 ***
 > This site and the scripts are not officially affiliated with Ingress or Niantic Labs. Using these scripts is likely to be considered against the Ingress Terms of Service. Any use is at your own risk. >
 
 IITC posts this at the bottom of each page on the website to cover themselves.  
 
-##NIA and IITC##
+## NIA and IITC ##
 When Andrew Krug was the Community Manager, he answered MANY AMA questions.  The Latest update is:
 
 20 Jan 2018
@@ -23,7 +23,7 @@ When Andrew Krug was the Community Manager, he answered MANY AMA questions.  The
 >**A19**: We are looking at redoing the terms of service. One of the things I'm advocating for is that - we can't enumerate all things that are permitted and aren't, - licensing or endorsing things like ingreasmosaik and iitc, ways that we can make things more apparent that some things are more okay to use. We used specific language for a reason like "negatively impacts the community". We recognise the value of these tools so the question is how do we avoid liability with people using things like player tracker, but still recognise the positive effects of some tools. Time will tell and we need lawyers to sign off.
 
 
-#Wasabee #
+# Wasabee #
 ***
 Wasabee Developers have been VERY Careful to make sure Wasabee utilizes Only the data which is sent to your computer from Niantic utilizing the site [https://intel.ingress.com](https://intel.ingress.com).  Anything within Wasabee which may come under scrutiny vs the TOS will be referenced in those Specific areas, and full explanations to current actual processes will be included.  
 
