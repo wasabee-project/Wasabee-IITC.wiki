@@ -1,0 +1,29 @@
+# Op Settings
+This is the Operation settings page.  It allows you to change:
+* Operation Name
+* Color
+* Comments
+* Reference Tine
+Clickable Items:
+* Clear Portals/Links/Markers - Deletes everything, BUT keeps the operation.  
+* Remove local copy - Deletes the local copy on This device.  This does NOT Remove from Server, and removes completely IF it was not uploaded to any server. 
+* Op Permissions - Opens menu for adding teams to your operation.
+* Zones - Opens menu for Zone operations for Operation Security and multi-staged operations
+* Duplicate Operation - Duplicates the operation and adds a date to the Operation Name field.  
+# Checklist
+This is where the "step by step" checklist is.  It places Blockers as Step 0, and everything after that in a Base to Spine configuration for most fields.  
+
+IF you start deleting and custom drawing, you may have to check the checklist and reorder lines.  
+
+To re-order within this menu, simply select the number in the Order Column and change it to what it needs to be.  This Does allow multiple lines with the same number.    Do not forget to press the Upload operation button when doing these numbering changes.   
+# Blockers
+These are the Known Blockers for the operation.  
+> add in how is figured and worked.
+# Keys
+This is the Key list for the operation.  Portals, Required, On-hand and Capsule data is for clear organization.  
+# Export Op
+This allows you to export the operation in its current state to other people.  
+1. An operation which is exported in this way MAY call into the hands of the wrong faction.  
+2. It is better to have players in many cases try Wasabee by adding them to a Team.  
+3. If using Darw Tools Export, you only get the links.  Markers are not currently supported.  
+4. This does not export to stock intel.  
