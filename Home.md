@@ -104,5 +104,5 @@ Button | Name | Description
   - IITC plugin and mobile app should update automatically when a change is pushed
 
 ## Niantic TOS and Wasabee
-***
+
 Overall information is [Here](https://github.com/wasabee-project/Wasabee-IITC/wiki/Niantic-TOS-and-Wasabee).   Anything within Wasabee which may come under scrutiny vs the TOS will be referenced in those Specific areas, and full explanations to current actual processes will be included.
