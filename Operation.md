@@ -39,7 +39,7 @@ Buttons at the bottom include
 This is the Key list for the operation.  Portals, Required, On-hand and Capsule data is for clear organization.  
 # Export Op
 This allows you to export the operation in its current state to other people.  
-1. An operation which is exported in this way MAY call into the hands of the wrong faction.  
-2. It is better to have players in many cases try Wasabee by adding them to a Team.  
-3. If using Darw Tools Export, you only get the links.  Markers are not currently supported.  
-4. This does not export to stock intel.  
+1. An operation which is exported in this way MAY fall into the hands of the wrong faction.  
+2. It is better to have players join a team and utilize Wasabee.  
+3. If using Draw Tools Export, you only get the links.  Markers are not currently supported.  
+4. Export Op does not export to stock intel.  
