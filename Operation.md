@@ -17,8 +17,20 @@ IF you start deleting and custom drawing, you may have to check the checklist an
 
 To re-order within this menu, simply select the number in the Order Column and change it to what it needs to be.  This Does allow multiple lines with the same number.    Do not forget to press the Upload operation button when doing these numbering changes.   
 # Blockers
-These are the Known Blockers for the operation.  
-> add in how is figured and worked.
+These are the Known Blockers for the operation.
+The Chart at the top shows the following fields: 
+* From Portal - One end which blocks drawn links
+* Count - Number of links in or out from the From Portal
+* To Portal - Other end which blocks drawn link.
+* Count - Number of links in or out from the To Portal.
+Buttons at the bottom include
+* Ok - Closes window
+* Auto-Mark - Marks all blockers with Either Destroy(Res Portal) or Use Virus(ENL Portal)
+* Reset - Removes All data from Known Blockers
+* Load Portals - Loads portal names for blocker assignment
+* Trawl Lanes - Opens the Trawl menu.
+* Clear Automark - Removes markers with the comment "auto-marked"   
+
 # Keys
 This is the Key list for the operation.  Portals, Required, On-hand and Capsule data is for clear organization.  
 # Export Op
