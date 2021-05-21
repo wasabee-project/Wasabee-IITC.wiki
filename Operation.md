@@ -3,7 +3,8 @@ This is the Operation settings page.  It allows you to change:
 * Operation Name
 * Color
 * Comments
-* Reference Tine
+* Reference Time
+
 Clickable Items:
 * Clear Portals/Links/Markers - Deletes everything, BUT keeps the operation.  
 * Remove local copy - Deletes the local copy on This device.  This does NOT Remove from Server, and removes completely IF it was not uploaded to any server. 
