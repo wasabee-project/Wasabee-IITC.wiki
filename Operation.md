@@ -31,7 +31,7 @@ Buttons at the bottom include
 > Guaranteed to be the smallest number of kills, not necessarily the smartest number of kills. If it is a 5 kill solution, it might not be the only possible 5 kill solution.
 * Reset - Removes All data from Known Blockers
 * Load Portals - Loads portal names for blocker assignment
-* Trawl Lanes - Opens the Trawl menu.
+* Trawl Lanes - Opens the Trawl menu.  For information specific to Trawl see its [Dedicated page](https://github.com/wasabee-project/Wasabee-IITC/wiki/Trawl)
 * Clear Automark - Removes markers with the comment "auto-marked"   
 
 # Keys
