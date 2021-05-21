@@ -18,10 +18,11 @@ Niantic (Via Andrew) has stated that IITC in its intended form is "allowed, but 
 
 1. Select Trawl Lanes from the Known Blockers menu.
 2. Enable or disable the two options at the top
-> Clear Before and Auto-Mark After per your preference.
+* Clear virus/destroy markers before trawling -  Removes all virus and Destroy markers already placed on operation
+* Auto-mark blockers after trawling - Same as Auto-Mark on the Known Blockers menu.
 3. Select Trawl for Blockers.
 * Trawl zooms into the "All Links" zoom level along your already drawn plan.
-* Niantic sends your computer All the Links that are visable on your window
+* Niantic sends your computer All the Links that are visible on your window
 * IITC and Wasabee Collates that data into the Known Blockers window.  
 * Once area fully loaded...
 * Trawl moves to the next area of tiles that have not been loaded.  IF an area has been loaded already, Trawl will move past it.
