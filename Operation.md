@@ -23,9 +23,12 @@ The Chart at the top shows the following fields:
 * Count - Number of links in or out from the From Portal
 * To Portal - Other end which blocks drawn link.
 * Count - Number of links in or out from the To Portal.
+
 Buttons at the bottom include
 * Ok - Closes window
 * Auto-Mark - Marks all blockers with Either Destroy(Res Portal) or Use Virus(ENL Portal)
+> It sorts that list from greatest to smallest. Taking the first one. Marking it. (if there are multiple of the same score, it is random).  Repeat, working down the list until there are no more blockers.
+> Guaranteed to be the smallest number of kills, not necessarily the smartest number of kills. If it is a 5 kill solution, it might not be the only possible 5 kill solution.
 * Reset - Removes All data from Known Blockers
 * Load Portals - Loads portal names for blocker assignment
 * Trawl Lanes - Opens the Trawl menu.
