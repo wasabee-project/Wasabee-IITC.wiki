@@ -1,9 +1,9 @@
 This is a full list of tips that can be seen when logging in to Wasabee.
 
 >On Android mobile devices - IITC mobile sometimes does not update a 3rd party plugins correctly. If you are having issues with Wasabee, follow these steps:
-1. Unload IITC. 
-2. Use a file navigation program OR plug your device into your home computer via USB cable and navigate to "This PC\<Your Device>\Phone\IITC_Mobile\Plugins". This is the folder where all 3rd party plugins for IITC are placed.
-3. In the Plugins folder, you should see one (and only one) file called wasabee.user.js. If you see more than one OR if you see something like wasabee.user.js.user.js (and so on) delete all the files. Once they are deleted, if you have a good copy of wasabee.user.js you can copy it to that folder. If you do not have a good copy of the script, visit the Wasabee current release download link at https://cdn2.wasabee.rocks/iitcplugin/prod/wasabee.user.js and download a new copy.  
+>1. Unload IITC. 
+>2. Use a file navigation program OR plug your device into your home computer via USB cable and navigate to "This PC\<Your Device>\Phone\IITC_Mobile\Plugins". This is the folder where all 3rd party plugins for IITC are placed.
+>3. In the Plugins folder, you should see one (and only one) file called wasabee.user.js. If you see more than one OR if you see something like wasabee.user.js.user.js (and so on) delete all the files. Once they are deleted, if you have a good copy of wasabee.user.js you can copy it to that folder. If you do not have a good copy of the script, visit the Wasabee current release download link at https://cdn2.wasabee.rocks/iitcplugin/prod/wasabee.user.js and download a new copy.  
 
 > When you make changes to an OP, be sure to upload to the server so you can access it across all instances of Wasabee.
 
