@@ -2,6 +2,8 @@
 
 # Installing Wasabee
 
+If you need a copy of the current release - you can download wasabee from: https://cdn2.wasabee.rocks/iitcplugin/prod/wasabee.user.js
+
 > The Wasabee team recommends using Chrome as the browser for anything Wasabee related.  Chrome is the ONLY browser that is known to fully support all features.  Wasabee relies upon IITC-CE in order to function. Regardless of platform, you must have already installed IITC-CE from [https://iitc.app/](https://iitc.app/) in order to use Wasabee.
 
 
