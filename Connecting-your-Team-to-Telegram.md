@@ -26,3 +26,12 @@ To see assignments
 ```
 /assignments
 ```
+
+To see assignments for a specific individual
+```
+/assignments @{telegramName}
+```
+or
+```
+/assignments {agentName}
+```
