@@ -1,5 +1,3 @@
-This is a full list of tips that can be seen when logging in to Wasabee.
-
 >On Android mobile devices - IITC mobile sometimes does not update a 3rd party plugins correctly. If you are having issues with Wasabee, follow these steps:
 >1. Unload IITC. 
 >2. Use a file navigation program OR plug your device into your home computer via USB cable and navigate to "This PC\<Your Device>\Phone\IITC_Mobile\Plugins". This is the folder where all 3rd party plugins for IITC are placed.
