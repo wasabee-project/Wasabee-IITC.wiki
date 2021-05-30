@@ -6,7 +6,7 @@ To start, send a message the appropriate bot:
 * @WasabeeAP_bot for the Asia/Pacific server (ap.wasabee.rocks)
 
 Create a new chat for your team, if necessary.
-Invite the bot to the chat.
+Invite the bot to the chat. Do not give the bot the ability to read message contents.
 
 Get the team ID for your team using the WebUI for your Wasabee Server.
 
