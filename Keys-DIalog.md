@@ -1,9 +1,12 @@
-The Keys dialog is simple, one line per anchor, one line per getkey marker.
+To access the keys dialog, click on the second icon on the Wasabee toolbar, the one that is just three lines, and then click on the Keys subaction
 
-for each anchor: the number of inbound links, the number of keys from agents, the number of 'my key' (and the corresponding capsule)
+There are several sections to the menu that pops up: Portal name, Required, On Hand, My Count, My Capsule ID
 
-for each getkey marker: no number, so it's written "open request", then 3 other columns are the same as anchors
+Portal name is the name of the portal
+The number of keys required is calculated by the number of inbound links to the portal
+The number in the On Hand field changes based on the number entered in to the My Count field
+The My Capsule ID is where you can enter the capsule your keys are stored in
 
-if an anchor has a 'get' marker, the count will be shared.
+If the words [Open Request] appear next to a portal name, that indicates there is a 'get keys' marker on that portal. IF that is the case, the portal name will be listed twice: once for the marker and once for non-marker functions. These lines are not independent and entering a count in the My Keys column or a number in the capsule ID column on one will cause the same information to show on the other. Open Request is simply an easy way for you to glance at the check list and see if someone needs to farm keys for a portal or not.
 
 click on the 'On hand' number to get details
