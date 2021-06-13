@@ -73,6 +73,8 @@ Button | Name | Description
   - setting order
 
 # Advanced Usage for Operations
+- Keys dialog
+  - details concerning op keys
 
 - Using the server
   - logging in
