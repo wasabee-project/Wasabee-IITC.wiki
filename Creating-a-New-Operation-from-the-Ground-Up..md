@@ -6,7 +6,7 @@ _You have access to Wasabee including:_
 * _Wasabee App_
 
 # Where to begin?
-In order to be able to create an operation, you need to start in Wasabee IITC. Click on the yellow bee icon, and select Log In. Once you are logged in, the bee icon will turn green. Click on the green bee, and select New Op. You can choose Add New Op, or Import Operation. Select Add New Op for now, and choose a name for your Op, and click OK. You should now see a list of available operations.
+In order to be able to create an operation, you need to start in **Wasabee IITC**. Click on the yellow bee icon, and select Log In. Once you are logged in, the bee icon will turn green. Click on the green bee, and select New Op. You can choose Add New Op, or Import Operation. Select Add New Op for now, and choose a name for your Op, and click OK. You should now see a list of available operations.
 * S - Server the Op is stored on (Can be Americas, Europe, Asia Pacific)
 * Name - Name of the Operation
 * Blank - Unknown
