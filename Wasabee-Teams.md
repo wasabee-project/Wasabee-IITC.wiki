@@ -8,4 +8,5 @@ Once you create a cardboard box and put at least one person in it, you can use t
 
 Now that you have a good idea to work with, let's proceed.
 
+[See adding agents to ops](https://github.com/wasabee-project/Wasabee-IITC/wiki/Adding-agents-to-ops)
 (need lots more detailed text here showing interfaces and explaining what each option on the menus is for) 
