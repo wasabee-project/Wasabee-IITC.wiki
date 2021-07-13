@@ -8,5 +8,11 @@ Once you create a cardboard box and put at least one person in it, you can use t
 
 Now that you have a good idea to work with, let's proceed.
 
+Adding teams to an op: once you have your team created, you can't do much with it until you add it to an op. You can add the same team to multiple ops, and it can have different permissions in each one if you like, however until you add it to at least one op it's like a cardboard box just sitting on the shelf. 
+
+To add a team to an op, first load the op in Wasabee-iitc OR log on to the Wasabee server and select Operations from the top menu. Then find the op you wish to add the team to and choose Permissions. Choose the team from the drop down menu, assign the team's role (read, write, assigned only), and click Add. Remember that since you are setting the permissions for the team, all members of the team will have the role you set. Read allows members of the team to see your op but not change it. Write allows them to change it. Assign only allows each member of the team to change and see only what you assign to that specific member.
+
+
+
 [See adding agents to ops](https://github.com/wasabee-project/Wasabee-IITC/wiki/Adding-agents-to-ops)
 (need lots more detailed text here showing interfaces and explaining what each option on the menus is for) 
