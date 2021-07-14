@@ -1,3 +1,5 @@
+[pedantic developer n.b.: You do not add agents to ops, you add agents to teams and give teams access to ops. The language here is not strictly correct, but good enough to get you started.]
+
 Before explaining anything else, please understand one important fact - you as the op owner are always part of the op. You own it, you created it, and you don't have to do anything special to be part of it - you don't even have to log in to the wasabee server, ever, to draw an op and then play around with it. You do have to log in to sync the op to the server, however, so that you can download it to your other devices or have your agents download it to their devices. 
 
 But if you want to add other people to an op, you first have to create at least one container for them to reside in. That container is called a Team, and it is a special object. This seems strange to a lot of people, and it might not make intuitive sense to you right now. That's fine. As you work with the concept, it will become familiar and make sense.
