@@ -8,7 +8,7 @@ Menu commands:
 
 Command         | Shortcut Key | Description
 ----------------|--------------|------------
-**Change Mode** | `M`          | Toggles between fields or links draw mode.
+**Change Mode** | `M`          | Toggles between fields, links, or starburst draw mode.
 **Change Color**|              | Opens **Color** window for choosing color for the next links drawn.
 **End**         | `ESC`        | Ends quick draw. 
 
