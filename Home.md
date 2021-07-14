@@ -11,11 +11,11 @@ If you need a copy of the current release - you can download wasabee from: https
 
 ## Desktop
 
-Navigate to [https://am.wasabee.rocks/static/prod/wasabee.user.js](https://am.wasabee.rocks/static/prod/wasabee.user.js) and you will see the install screen. Click the install button to proceed. Once Wasabee is installed you will need to refresh (F5) the intel page in order to see and interact with Wasabee.
+Navigate to [https://cdn2.wasabee.rocks/iitcplugin/prod/wasabee.user.js](https://cdn2.wasabee.rocks/iitcplugin/prod/wasabee.user.js) and you will see the install screen. Click the install button to proceed. Once Wasabee is installed you will need to refresh (F5) the intel page in order to see and interact with Wasabee.
 
 ## Android Mobile
 
-Navigate to [https://am.wasabee.rocks/static/prod/wasabee.user.js](https://am.wasabee.rocks/static/prod/wasabee.user.js) and select the IITC-CE app in the program selection menu. From there you will be asked if you want to install. Click okay. IITC should automatically reload. If not, please manually reload from the menu.
+Navigate to [https://cdn2.wasabee.rocks/iitcplugin/prod/wasabee.user.js](https://cdn2.wasabee.rocks/iitcplugin/prod/wasabee.user.js) and select the IITC-CE app in the program selection menu. From there you will be asked if you want to install. Click okay. IITC should automatically reload. If not, please manually reload from the menu.
 
 ## iOS Mobile
 
