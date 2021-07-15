@@ -7,7 +7,7 @@ Wasabee is not one thing, but a set of tools that work together.
 * > facilitate communication between operators and agents
 * > coordinate agent location
 
-* Wasabee-IIC
+* Wasabee-IITC
 * > Operation planning (drawing links, marking targets, etc)
 * > Team management
 * > display agent location
