@@ -1,6 +1,6 @@
 > This wiki is an incomplete WIP
 
-# Installing Wasabee
+# Installing Wasabee-IITC
 
 If you need a copy of the current release - you can download wasabee from: https://cdn2.wasabee.rocks/iitcplugin/prod/wasabee.user.js
 
@@ -9,17 +9,17 @@ If you need a copy of the current release - you can download wasabee from: https
 
 > If your .rocks email is different than the email you use for intel, you need to use OneTimeToken for Wasabee login. The token can be found on the settings page on your regional server.
 
-## Desktop
+## Wasabee-IITC on Desktop
 
 Navigate to [https://cdn2.wasabee.rocks/iitcplugin/prod/wasabee.user.js](https://cdn2.wasabee.rocks/iitcplugin/prod/wasabee.user.js) and you will see the install screen. Click the install button to proceed. Once Wasabee is installed you will need to refresh (F5) the intel page in order to see and interact with Wasabee.
 
-## Android Mobile
+## Wasabee-IITC on Android Mobile
 
 Navigate to [https://cdn2.wasabee.rocks/iitcplugin/prod/wasabee.user.js](https://cdn2.wasabee.rocks/iitcplugin/prod/wasabee.user.js) and select the IITC-CE app in the program selection menu. From there you will be asked if you want to install. Click okay. IITC should automatically reload. If not, please manually reload from the menu.
 
-## iOS Mobile
+## Wasabee-IITC on iOS IITC Mobile
 
-Please see this tutorial video on how to install Wasabee on iOS devices: [https://www.youtube.com/watch?v=UTNW6w1WCqk](https://www.youtube.com/watch?v=UTNW6w1WCqk)
+Please see this tutorial video on how to install Wasabee-IITC on iOS devices: [https://www.youtube.com/watch?v=UTNW6w1WCqk](https://www.youtube.com/watch?v=UTNW6w1WCqk)
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=UTNW6w1WCqk
 " target="_blank"><img src="http://img.youtube.com/vi/UTNW6w1WCqk/0.jpg" 
@@ -109,4 +109,4 @@ Button | Name | Description
 
 ## Niantic TOS and Wasabee
 
-Overall information is [Here](https://github.com/wasabee-project/Wasabee-IITC/wiki/Niantic-TOS-and-Wasabee).   Anything within Wasabee which may come under scrutiny vs the TOS will be referenced in those Specific areas, and full explanations to current actual processes will be included.
+Overall information is [Here](https://github.com/wasabee-project/Wasabee-IITC/wiki/Niantic-TOS-and-Wasabee). Anything within Wasabee which may come under scrutiny vs the TOS will be referenced in those Specific areas, and full explanations to current actual processes will be included.
