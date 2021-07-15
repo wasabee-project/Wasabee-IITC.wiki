@@ -3,7 +3,7 @@ This is the Operation settings page.  It allows you to change:
 * Operation Name
 * Color
 * Comments
-* Reference Time
+* [Reference Time](https://github.com/wasabee-project/Wasabee-IITC/wiki/Reference-Times-and-Deltas)
 
 Clickable Items:
 * Clear Portals/Links/Markers - Deletes everything, BUT keeps the operation.  
