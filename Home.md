@@ -73,8 +73,7 @@ Button | Name | Description
   - setting order
 
 # Advanced Usage for Operations
-- Keys dialog
-  - details concerning op keys
+- [Tracking Keys](https://github.com/wasabee-project/Wasabee-IITC/wiki/Keys-DIalog)
 
 - Using the server
   - logging in
@@ -88,11 +87,8 @@ Button | Name | Description
   - creating a team
   - adding agents to teams (must be in W first)
   - join link token (recommended method for most situations)
-  - squads
 
-- Permissions
-  - giving a team permission to your op
-  - read / write / assigned-only
+- [Operation Permissions](https://github.com/wasabee-project/Wasabee-IITC/wiki/Operation-Permissions)
 
 - Assignments
   - gotta push the op to the server first
@@ -104,8 +100,7 @@ Button | Name | Description
   - send location via : (in order of preference) the mobile client, the IITC plugin, webui, telegram
   - displaying agent location
 
-- Firebase real-time updates
-  - IITC plugin and mobile app should update automatically when a change is pushed
+- [Firebase real-time updates](https://github.com/wasabee-project/Wasabee-IITC/wiki/Wasabee-and-Firebase-Cloud-Messaging)
 
 ## Niantic TOS and Wasabee
 
