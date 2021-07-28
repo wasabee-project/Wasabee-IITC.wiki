@@ -10,27 +10,27 @@ Once you create a cardboard box and put at least one person in it, you can use t
 
 Now that you have a good idea to work with, let's proceed.
 
-Adding teams to an op: once you have your team created, you can't do much with it until you add it to an op. You can add the same team to multiple ops, and it can have different permissions in each one if you like, however until you add it to at least one op it's like a cardboard box just sitting on the shelf. 
+[Giving a team permissions to access an operation](https://github.com/wasabee-project/Wasabee-IITC/wiki/Operation-Permissions): once you have your team created, you can't do much with it until you give it permission to access an operation. You can give the same team permission to multiple ops, and it can have different permissions in each one if you like, however until you give it permission to at least one op it's like a cardboard box just sitting on the shelf. 
 
-To add a team to an op, first load the op in Wasabee-iitc OR log on to the Wasabee server and select Operations from the top menu. Then find the op you wish to add the team to and choose Permissions. Choose the team from the drop down menu, assign the team's role (read, write, assigned only), and click Add. Remember that since you are setting the permissions for the team, all members of the team will have the role you set. Read allows members of the team to see your op but not change it. Write allows them to change it. Assign only allows each member of the team to change and see only what you assign to that specific member.
+To give a team access to an op, first load the op in Wasabee-iitc OR log on to the Wasabee WebUI and select Operations from the top menu. Then find the op you wish to give access for the team to and choose Permissions. Choose the team from the drop down menu, assign the team's role (read, write, assigned only), and click Add. Remember that since you are setting the permissions for the team, all members of the team will have the role you set. Read allows members of the team to see your op but not change it. Write allows them to change it. Assign only allows each member of the team to change and see only what you assign to that specific member.
 
 Now that you understand what a team is, and why Wasabee requires it, let's clear up some things about teams. 
 
-You CAN access the teams menu on both the Wasabee server and Wasabee-iitc interfaces, create new teams, and manage a team you own.
+You CAN access the teams menu on both the Wasabee WebUI and Wasabee-iitc interfaces, create new teams, and manage a team you own.
 
-If you have a team, and you want to modify it, choose Teams and then look through the menu of existing teams for the one you wish to modify. On the Wasabee server, click the team name, then on the tabs at the top, click manage. On the wasabee-iitc interface, find the team name and in the 4th column, you'll find the word manage, click on it.
+If you have a team, and you want to modify it, choose Teams and then look through the menu of existing teams for the one you wish to modify. In the Wasabee WebUI, click the team name, then on the tabs at the top, click manage. On the wasabee-iitc interface, find the team name and in the 4th column, you'll find the word manage, click on it.
 
-On the wasabee server, once you click manage you can add a new agent or remove agents that are in the op. You can also set the squad they are on by typing into the text field. There's also a settings tab that will let you do other things to the team.
+In the WebUI, once you click manage you can add a new agent or remove agents that are in the op. You can also set the squad they are on by typing into the text field. There's also a settings tab that will let you do other things to the team.
 
 On the wasabee-iitc interface, once you click manage, you can Add an agent, remove an agent, change the squad they are on, rename the team, enter an enl.rocks community if there is one, create a join link, remove the team.
 
 Both interfaces essentially allow you to do exactly the same thing to the team, but one has all the options on a single menu, the other has various things on different tabs.
 
-If you don't have a team, choose Teams and then find New Team (Wasabee-iitc) or Create new team (Wasabee server). For both interfaces, just enter the team name you want to use and either click OK or New Team.
+If you don't have a team, choose Teams and then find New Team (Wasabee-iitc) or Create new team (WebUI). For both interfaces, just enter the team name you want to use and either click OK or New Team.
 
 
 
 
 
-[See adding agents to ops](https://github.com/wasabee-project/Wasabee-IITC/wiki/Adding-agents-to-teams-(and-giving-teams-access-to-ops))
+[See giving teams access to operations](https://github.com/wasabee-project/Wasabee-IITC/wiki/Adding-agents-to-teams-(and-giving-teams-access-to-ops))
 (need lots more detailed text here showing interfaces and explaining what each option on the menus is for) 
