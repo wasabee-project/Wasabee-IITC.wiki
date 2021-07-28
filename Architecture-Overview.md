@@ -6,4 +6,4 @@ The components in orange are not in our control. Those in green are.
 
 See also:
 * [Firebase Cloud Messaging](https://github.com/wasabee-project/Wasabee-IITC/wiki/Wasabee-and-Firebase-Cloud-Messaging)
-* [Telegram] (https://github.com/wasabee-project/Wasabee-IITC/wiki/Connecting-your-Team-to-Telegram)
+* [Telegram](https://github.com/wasabee-project/Wasabee-IITC/wiki/Connecting-your-Team-to-Telegram)
