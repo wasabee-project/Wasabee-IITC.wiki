@@ -21,18 +21,18 @@ Each time a change is made to the operation data on the server (e.g. when the op
 
 This is a trivial case, but it shows the logic
 
-1. Agent Joe, using Wasabee-IITC downloads operation data version 23 from the server
-2. Agent Joe, using Wasabee-IITC makes some changes to the data
-3. Agent Joe, using Wasabee-IITC sends the changed data to Wasabee-Server, saying "this is based on 23"
+1. Agent Joe (using Wasabee-IITC) downloads operation data version 23 from the server
+2. Agent Joe makes some changes to the data
+3. Agent Joe sends the changed data to Wasabee-Server, saying "this is based on 23"
 4. Wasabee-Server responds "23 is the most recent version I have, so this is good. I've made the changes, it is now version 24." The server announces to all team members, "please update to 24"
-5. Agent Kim, using Wasabee-Mobile marks a target as complete. The server accepts the change and announces to all team members, "please update to 25"
+5. Agent Kim (using Wasabee-Mobile) marks a target as complete. The server accepts the change and announces to all team members, "please update to 25"
 6. Agent Joe was offline while this announcement went out, but resumes working on the operation using Wasabee-IITC.
-7. Agent Joe, using Wasabee-IITC sends the changed data to Wasabee-Server, saying "this is based on 24"
+7. Agent Joe sends the changed data to Wasabee-Server, saying "this is based on 24"
 8. Wasabee-Server responds, "no, you should be on 25."
-9. Wasabee-IITC downloads 25, and displays an dialog to Agent Joe asking how to resolve the conflict:
+9. Agent Joe's Wasabee-IITC downloads 25, and displays an dialog to Agent Joe asking how to resolve the conflict:
 * Use local (discard any changes on the server)
 * Use server (discard changes made locally)
 * Rebase (attempt to apply local changes to version 25)
-10. Agent Joe, using Wasabee-IITC pushes the updated version of the op to the server (either based on 25, or saying, "just overwrite what is there")
+10. Agent Joe pushes the updated version of the op to the server (either based on 25, or saying, "just overwrite what is there")
 11. Wasabee-Server applies the changes, and announces to all team members, "please update to 26."
 
