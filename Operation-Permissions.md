@@ -25,7 +25,7 @@ Assigned only permission allows agents on the team to see only tasks (markers an
 
 # Zones
 
-Read access can be granted to a team on a per-zone basis. For example, an operation might have 4 zones. A team would need to be created for each zone, and each of these teams would be given read access to the specific zone. Agents on each team would be able to see all tasks which are designated as being in their zone, but nothing from other zones. This is useful for very large operations where some degree of compartmentalization is required, but agents still are trusted enough to "claim" markers in their area, or have a voice in their assignments.
+Read access can be granted to a team on a per-[zone](https://github.com/wasabee-project/Wasabee-IITC/wiki/Zones:-needs-edits-and-additional-information) basis. For example, an operation might have 4 zones. A team would need to be created for each zone, and each of these teams would be given read access to the specific zone. Agents on each team would be able to see all tasks which are designated as being in their zone, but nothing from other zones. This is useful for very large operations where some degree of compartmentalization is required, but agents still are trusted enough to "claim" markers in their area, or have a voice in their assignments.
 
 If an agent is on a team with access to one zone (e.g. "pink"), but has an assignment in a different zone (e.g. "orange"), the assigned task will be visible as well as the full "pink" zone for this particular agent. That is to say, assigned tasks are always visible to the assignee. If an agent is on multiple teams, each with different zone access, the agent will see all zones for which they have access.
 
