@@ -8,7 +8,7 @@ This is the Operation settings page.  It allows you to change:
 Clickable Items:
 * Clear Portals/Links/Markers - Deletes everything, BUT keeps the operation.  
 * Remove local copy - Deletes the local copy on This device.  This does NOT Remove from Server, and removes completely IF it was not uploaded to any server. 
-* Op Permissions - Opens menu for adding teams to your operation.
+* [Op Permissions](https://github.com/wasabee-project/Wasabee-IITC/wiki/Operation-Permissions) - Opens menu for adding teams to your operation.
 * Zones - Opens menu for Zone operations for Operation Security and multi-staged operations
 * Duplicate Operation - Duplicates the operation and adds a date to the Operation Name field.  
 # Checklist
