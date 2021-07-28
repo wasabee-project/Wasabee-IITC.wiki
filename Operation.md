@@ -9,7 +9,7 @@ Clickable Items:
 * Clear Portals/Links/Markers - Deletes everything, BUT keeps the operation.  
 * Remove local copy - Deletes the local copy on This device.  This does NOT Remove from Server, and removes completely IF it was not uploaded to any server. 
 * [Op Permissions](https://github.com/wasabee-project/Wasabee-IITC/wiki/Operation-Permissions) - Opens menu for adding teams to your operation.
-* Zones - Opens menu for Zone operations for Operation Security and multi-staged operations
+* [Zones](https://github.com/wasabee-project/Wasabee-IITC/wiki/Zones:-needs-edits-and-additional-information) - Opens menu for Zone operations for Operation Security and multi-staged operations
 * Duplicate Operation - Duplicates the operation and adds a date to the Operation Name field.  
 # Checklist
 This is where the "step by step" checklist is.  It places Blockers as Step 0, and everything after that in a Base to Spine configuration for most fields.  
