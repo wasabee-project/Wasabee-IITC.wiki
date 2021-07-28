@@ -4,12 +4,12 @@ It is possible for multiple people to be making changes to a single operation on
 
 # Who can make changes to an operation
 
-The owner of the operation can make changes to the operation, even if no permissions are set. Anyone on a team with write access to an operation can make changes to the operation. These two should be fairly clear. Ideally any team with write access to an operation should be limited to just those who expressly need the access. Those with write access should communicate when they are making changes.
+The owner of the operation can make changes to the operation, even if no [permissions](https://github.com/wasabee-project/Wasabee-IITC/wiki/Operation-Permissions) are set. Anyone on a team with [write permission](https://github.com/wasabee-project/Wasabee-IITC/wiki/Operation-Permissions) to an operation can make changes to the operation. These two should be fairly clear. Ideally any team with write access to an operation should be limited to just those who expressly need the access. Those with write access should communicate when they are making changes.
 
 In addition to the operation owner and those on teams with write permissions, there are a limited number of cases where other agents can edit an operation. These are:
 
 * Agents can change the status of markers and links which are assigned to them (mark the task as completed, reject the assignment, acknowledge the assignment)
-* Agents can enter in key counts for anchor portals (those with incoming/outgoing links) and portals with "Get Key" markers.
+* Agents can enter in [key counts](https://github.com/wasabee-project/Wasabee-IITC/wiki/Keys-DIalog) for anchor portals (those with incoming/outgoing links) and portals with "Get Key" markers.
 
 While unlikely to conflict with other changes, these are technically "changes" to the operation data.
 
