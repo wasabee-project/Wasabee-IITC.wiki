@@ -32,5 +32,5 @@ If you don't have a team, choose Teams and then find New Team (Wasabee-iitc) or 
 
 
 
-[See adding agents to ops](https://github.com/wasabee-project/Wasabee-IITC/wiki/Adding-agents-to-ops)
+[See adding agents to ops](https://github.com/wasabee-project/Wasabee-IITC/wiki/Adding-agents-to-teams-(and-giving-teams-access-to-ops))
 (need lots more detailed text here showing interfaces and explaining what each option on the menus is for) 
