@@ -26,12 +26,12 @@ The Wasabee-Server software sends FCM messages to the various clients (Wasabee-I
 
 # Clients that support FCM
 
-All clients hosted in Google Chrome work properly: Wasabee-IITC, Wasabee-WebUI
-Wasabee-Mobile on Android has good support for FCM
+* All clients hosted in Google Chrome work properly: Wasabee-IITC, Wasabee-WebUI
+* Wasabee-Mobile on Android has good support for FCM
 
 # Clients that do not support FCM
 
-Clients hosted in Apple Safari
-Wasabee-Mobile on iOS (support is coming)
-Wasabee-IITC hosted in IITC-Mobile on Android or iOS
-Clients hosted in Firefox (double check this)
+* Clients hosted in Apple Safari
+* Wasabee-Mobile on iOS (support is coming)
+* Wasabee-IITC hosted in IITC-Mobile on Android or iOS
+* Clients hosted in Firefox (double check this)
