@@ -65,8 +65,22 @@ V teams include the concept of roles. There are two options for mapping V teams 
 
 Log in to v.enl.one, click your agent name in the upper-right corner, select "My Teams." Click the "Administrate" button for the desired team. Look in the URL for the team ID number (e.g. https://v.enl.one/teams/1734/edit is ID number 1734 ).
 
+Create an API key at V (how?)
+
 Add "https://{wasabee server}/v" for the web hook (e.g. https://am.wasabee.rocks/v for the Americas server). This allows V to update wasabee when changes are made at V.
 
 ### Configure wasabee using the WebUI
 
-Log into the wasabee server with the desired team. Select the team. Choose the "settings" tab. Type the V team ID in the appropriate field. If the wasabee team is for a single role, select the appropriate role.
+Log into the WebUI for the wasabee server with the desired team.
+
+In your agent settings in the WebUI, specify the V API key in the appropriate field.
+
+Select the team. Choose the "settings" tab. Type the V team ID in the appropriate field. If the wasabee team is for a single role, select the appropriate role.
+
+## Bulk V team/role import
+
+There is no friendly user interface for it, but a bulk V team/role import exists.
+
+Place a request to: https://{wasabee server}/api/v1/team/vbulkimport?mode=VTEAMID
+
+This will create all the Wasabee teams required to ensure that each role on the specified V team is created. It will not create duplicates (and can safely be run multiple times). Your V API key must be set in the Wasabee WebUI agent settings for this to work.
