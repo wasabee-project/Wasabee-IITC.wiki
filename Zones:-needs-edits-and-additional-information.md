@@ -2,7 +2,7 @@
 
 Zones are a way of segregating parts of an operation into smaller units. Zones can be geographic (bounded to a region on the map) or logical, or a hybrid of both. Zones allow segregation of access to operation data through the Wasabee [permission system](https://github.com/wasabee-project/Wasabee-IITC/wiki/Operation-Permissions).
 
-Most operations do not need zone functionality. For larger operations, where compartmentalization of information is desired, zones provide a way to ensure that agents in an area know what needs to be done in their area without sharing the entire plan with them.
+Most operations do not need zone functionality. For larger operations, where compartmentalization of information is desired, zones provide a way to ensure that agents in an area know what needs to be done in their area without sharing the entire plan with them. For example, in a Texas operation, one zone could be the area around Dallas, another around San Antonio, and a third around Austin. These zones can be delineated on the map and the links and markers added to the operation will be automatically placed in the appropriate zone when they are created--ensuring that Dallas agents only see tasks relevant to them, and so on.
 
 Zones can also be used to group stages of an operation together. For example, a zone can be defined for "phase 1" of a field and another for "phase 2." These logical zones do not have geographic boundaries set, but exist to aide the operator in knowing how to group and order tasks.
 
