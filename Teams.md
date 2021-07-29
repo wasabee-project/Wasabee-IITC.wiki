@@ -1,3 +1,13 @@
+# Overview
+
+Teams are the wasabee way of controlling access to resources. To allow other agents to see an operation's map and plan, they need to be on a team that has been given [permission](https://github.com/wasabee-project/Wasabee-IITC/wiki/Operation-Permissions) to access the operation.
+
+Teams also control access to agent location data. Agents control which teams can see their location on a per-team basis.
+
+Agents are added to teams, teams are given permissions to operations. Agents share location with teams.
+
+# Description
+
 Everyone knows what a team is, but most people don't feel they need a team just to have people be part of an op. This is true in practice, however Wasabee requires teams if the OP creator wants other people to be able to see, edit, or read the op. 
 
 This might seem backwards, but it works well. 
@@ -16,21 +26,24 @@ To give a team access to an op, first load the op in Wasabee-iitc OR log on to t
 
 Now that you understand what a team is, and why Wasabee requires it, let's clear up some things about teams. 
 
-You CAN access the teams menu on both the Wasabee WebUI and Wasabee-iitc interfaces, create new teams, and manage a team you own.
+You CAN access the teams menu on both the Wasabee WebUI and Wasabee-IITC interfaces, create new teams, and manage a team you own.
 
-If you have a team, and you want to modify it, choose Teams and then look through the menu of existing teams for the one you wish to modify. In the Wasabee WebUI, click the team name, then on the tabs at the top, click manage. On the wasabee-iitc interface, find the team name and in the 4th column, you'll find the word manage, click on it.
+If you have a team, and you want to modify it, choose Teams and then look through the menu of existing teams for the one you wish to modify. In the Wasabee WebUI, click the team name, then on the tabs at the top, click manage. On the Wasabee-IITC interface, find the team name and in the 4th column, you'll find the word manage, click on it.
+
+### Managing teams in the Wasabee-WebUI
 
 In the WebUI, once you click manage you can add a new agent or remove agents that are in the op. You can also set the squad they are on by typing into the text field. There's also a settings tab that will let you do other things to the team.
 
-On the wasabee-iitc interface, once you click manage, you can Add an agent, remove an agent, change the squad they are on, rename the team, enter an enl.rocks community if there is one, create a join link, remove the team.
+### Managing teams in Wasabee-IITC
+
+On the Wasabee-IITC interface, once you click manage, you can Add an agent, remove an agent, change the squad they are on, rename the team, enter an enl.rocks community if there is one, create a join link, remove the team.
+
+***
 
 Both interfaces essentially allow you to do exactly the same thing to the team, but one has all the options on a single menu, the other has various things on different tabs.
 
-If you don't have a team, choose Teams and then find New Team (Wasabee-iitc) or Create new team (WebUI). For both interfaces, just enter the team name you want to use and either click OK or New Team.
-
-
-
-
+If you don't have a team, choose Teams and then find New Team (Wasabee-IITC) or Create new team (WebUI). For both interfaces, just enter the team name you want to use and either click OK or New Team.
 
 [See giving teams access to operations](https://github.com/wasabee-project/Wasabee-IITC/wiki/Adding-agents-to-teams-(and-giving-teams-access-to-ops))
+
 (need lots more detailed text here showing interfaces and explaining what each option on the menus is for) 
