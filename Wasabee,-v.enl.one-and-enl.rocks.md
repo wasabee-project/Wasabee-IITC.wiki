@@ -36,4 +36,4 @@ On an agents first login to wasabee, a few additional steps are taken. If telegr
 
 # Syncing teams
 
-Wasabee can be configured to sync wasabee teams to rocks communities and V teams (or roles within a team). This functionality is documented elsewhere.
+[Wasabee can be configured to sync wasabee teams to rocks communities and V teams (or roles within a team).](https://github.com/wasabee-project/Wasabee-IITC/wiki/Integrating-Teams-with-V.enl.one-and-enlightened.rocks)
