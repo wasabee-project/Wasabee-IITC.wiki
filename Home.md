@@ -64,10 +64,7 @@ Button | Name | Description
 
 - Using the links dialog
 
-- Markers
-  - types
-  - state (pending/assigned/ack/complete)
-  - markers dialog
+- [Markers](https://github.com/wasabee-project/Wasabee-IITC/wiki/Markers)
 
 - The Checklist
   - setting order
