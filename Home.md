@@ -73,17 +73,20 @@ Button | Name | Description
   - setting order
 
 # Advanced Usage for Operations
-- [Tracking Keys](https://github.com/wasabee-project/Wasabee-IITC/wiki/Keys-DIalog)
-
-- Using the server
+- Server functions in Wasabee-IITC
   - logging in
+  - using an alternate server
+
+- Using the WebUI
+
+- [Tracking Keys](https://github.com/wasabee-project/Wasabee-IITC/wiki/Key-management-in-Wasabee)
 
 - Pushing ops to server
   - updating
-  - multiple-editor communication, rebase, etc...
+  - [Working with multiple editors](https://github.com/wasabee-project/Wasabee-IITC/wiki/Multiple-Simultaneous-Editors)
   - don't forget to push/update after a change
 
-- Teams
+- [Teams](https://github.com/wasabee-project/Wasabee-IITC/wiki/Teams)
   - creating a team
   - adding agents to teams (must be in W first)
   - join link token (recommended method for most situations)
