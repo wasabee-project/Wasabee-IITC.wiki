@@ -83,4 +83,6 @@ There is no friendly user interface for it, but a bulk V team/role import exists
 
 Place a request to: https://{wasabee server}/api/v1/team/vbulkimport?mode=VTEAMID
 
-This will create all the Wasabee teams required to ensure that each role on the specified V team is created. It will not create duplicates (and can safely be run multiple times). Your V API key must be set in the Wasabee WebUI agent settings for this to work.
+This will create all the Wasabee teams required to ensure that each role on the specified V team is created. It will not create duplicates (and can safely be run multiple times). Roles without any agents are ignored. The default team names can be changed once the teams are created.
+
+Your V API key must be set in the Wasabee WebUI agent settings for this to work.
