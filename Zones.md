@@ -15,3 +15,7 @@ To work with zones, open your op, then select zones and create some. If you make
 Markers and drawn links - double check to make sure they have been added to the correct zones. If needed, there are buttons at the bottom of checklist you can use to set markers and links to zones.
 
 If a drawn link goes from one zone to another, it will always be set to the zone it's thrown from.
+
+# Example Image
+
+![Zones](https://raw.githubusercontent.com/wiki/wasabee-project/Wasabee-IITC/images/zones.png)
