@@ -39,7 +39,7 @@ In Wasabee-IITC and in the Wasabee-Mobile app, marker state is indicated using a
 
 # Examples
 
-[![All Wasabee markers in all states on a single map](../images/allmarkers.png)](../images/allmarkers.png)
+[![All Wasabee markers in all states on a single map](https://raw.githubusercontent.com/wiki/wasabee-project/Wasabee-IITC/images/allmarkers.png)](https://raw.githubusercontent.com/wiki/wasabee-project/Wasabee-IITC/images/allmarkers.png)
 
 # A word about state
 
