@@ -36,3 +36,23 @@ This is a trivial case, but it shows the logic
 10. Agent Joe pushes the updated version of the op to the server (either based on 25, or saying, "just overwrite what is there")
 11. Wasabee-Server applies the changes, and announces to all team members, "please update to 26."
 
+# Atomic vs. Non-Atomic edits
+
+In systems where events can happen from multiple directions at once, "atomic" events are those that cannot be divided up into smaller parts. "Non-atomic" events are those that are divisible.
+
+Some Wasabee operations are atomic, these include:
+
+* Changing marker status (claiming a marker, acknowledging an assignment, rejecting an assignment, marking an assignment as completed) [from Wasabee-Mobile and Wasabee-WebUI; **In Wasabee-IITC these are non-atomic and require the entire operation to be uploaded**]
+* Adding an agent to a team
+* Adding or removing operations permissions
+* Changing an operation's owner
+* Changing a team's owner
+* Sending a target
+* Updating agent key counts
+* **All changes made in Wasabee-WebUI**
+
+These actions always take place atomically, without the need to upload the operation to the server, and with a much lower possibility of conflicts arising.
+
+All other operations are non-atomic and require the operation to be uploaded to the server. Marker status/assignment changes, in particular, need to be carefully considered when pushing changes from Wasabee-IITC to the server. It is generally safe (after version 0.20) to make changes to the operation, then download any updates from the server, then push the merged changes. If agents are marking assignments as completed, (and [FCM](https://github.com/wasabee-project/Wasabee-IITC/wiki/Wasabee-and-Firebase-Cloud-Messaging) isn't triggering automatic downloads), remembering to frequently download, as well as frequently upload changes is important.
+
+Since all changes made using Wasabee-WebUI are atomic, it can be advantageous to use the WebUI in some circumstances.
