@@ -11,7 +11,7 @@ In addition to the operation owner and those on teams with write permissions, th
 * Agents can change the status of markers and links which are assigned to them (mark the task as completed, reject the assignment, acknowledge the assignment)
 * Agents can enter in [key counts](https://github.com/wasabee-project/Wasabee-IITC/wiki/Keys-DIalog) for anchor portals (those with incoming/outgoing links) and portals with "Get Key" markers.
 
-While unlikely to conflict with other changes, these are technically "changes" to the operation data.
+While unlikely to conflict with other changes, these are technically "changes" to the operation data. These operations are [atomic](https://github.com/wasabee-project/Wasabee-IITC/wiki/Multiple-Simultaneous-Editors#atomic-vs-non-atomic-edits) and thus unlikely to be accidentally overwritten by incorrect merges.
 
 # What the Wasabee-Server does to reduce problems from conflicts
 
