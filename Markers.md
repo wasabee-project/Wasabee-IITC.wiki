@@ -37,6 +37,10 @@ Operators can adjust the state of a marker, acknowledging it on behalf of an age
 
 In Wasabee-IITC and in the Wasabee-Mobile app, marker state is indicated using a "halo" around the edge of the marker. Red for pending, white for assigned, gold/yellow for acknowledged, black for completed. This makes it easy to see the state of the tasks very quickly.
 
+# Examples
+
+[![All Wasabee markers in all states on a single map](../images/allmarkers.png)](../images/allmarkers.png)
+
 # A word about state
 
 Changing marker state in Wasabee-Mobile happens [atomically](https://github.com/wasabee-project/Wasabee-IITC/wiki/Multiple-Simultaneous-Editors#atomic-vs-non-atomic-edits) on the server, meaning it takes place without the need for the entire operation to be uploaded. This triggers a [Firebase Cloud Messaging](https://github.com/wasabee-project/Wasabee-IITC/wiki/Wasabee-and-Firebase-Cloud-Messaging) announcement to all teams with permission to access the operation, informing them that an update is available. When a marker is changed in Wasabee-IITC, [the change is not atomic](https://github.com/wasabee-project/Wasabee-IITC/wiki/Multiple-Simultaneous-Editors#atomic-vs-non-atomic-edits), the full operation needs to be pushed to the server (uploaded) in order for the change to be "real" and announced. Operators, or those using Wasabee-IITC to update marker state, should remember to push the changes frequently.
