@@ -42,14 +42,17 @@ In systems where events can happen from multiple directions at once, "atomic" ev
 
 Some Wasabee operations are atomic, these include:
 
-* Changing marker status (claiming a marker, acknowledging an assignment, rejecting an assignment, marking an assignment as completed) [from Wasabee-Mobile and Wasabee-WebUI; **In Wasabee-IITC these are non-atomic and require the entire operation to be uploaded**]
-* Adding an agent to a team
+* Changing marker status from Wasabee-Mobile and Wasabee-WebUI (claiming a marker, acknowledging an assignment, rejecting an assignment, marking an assignment as completed)
+>  **In Wasabee-IITC these are non-atomic and require the entire operation to be uploaded**
+* Adding an agent to a team; removing an agent from a team
+* Setting team options (v/rocks integration, etc)
 * Adding or removing operations permissions
 * Changing an operation's owner
 * Changing a team's owner
 * Sending a target
 * Updating agent key counts
 * **All changes made in Wasabee-WebUI**
+* **All changes made in Wasabee-Mobile**
 
 These actions always take place atomically, without the need to upload the operation to the server, and with a much lower possibility of conflicts arising.
 
