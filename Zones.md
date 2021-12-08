@@ -18,4 +18,4 @@ If a drawn link goes from one zone to another, it will always be set to the zone
 
 # Example Image
 
-![Zones](https://raw.githubusercontent.com/wiki/wasabee-project/Wasabee-IITC/images/zone color.png)
+![Zones](https://raw.githubusercontent.com/wiki/wasabee-project/Wasabee-IITC/images/zone%20color.png)
