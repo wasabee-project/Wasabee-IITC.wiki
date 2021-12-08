@@ -18,4 +18,4 @@ If a drawn link goes from one zone to another, it will always be set to the zone
 
 # Example Image
 
-![Zones](https://alteredrealitymag.com/wasabee/zones.png)
+![Zones](https://cdn2.wasabee.rocks/img/wiki/zones.png)
