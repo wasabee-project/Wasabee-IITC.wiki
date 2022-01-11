@@ -16,7 +16,7 @@ Nov-2018: Phtiv flipped from RES to ENL (again...). He wanted to be able to use 
 
 [...]
 
-2020-06-08 : A wild Wasabee join link has been shared in a french Telegram group. That's where fisher01 discovered the existence of Wasabee. That's only another start point.
+2020-06-08 : A wild wasabee Telegram join link has been shared in a french group. That's where fisher01 discovered the existence of wasabee. That's only another start point.
 
 somewhere between previous and next dates : The legacy mobile app has been abandoned earlier, an Android version created with Flutter is on the Play Store, but the iOS version is inexistant. The application isn't planned to get new updates. I (fisher01) already used the legacy app and it's a really useful tool. At this point, I was thinking about starting a new version from scratch, which would be available on both Android and iOS. It would'nt be hard since my fulltime job is to develop and maintain mobile apps.
 
