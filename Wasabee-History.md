@@ -14,4 +14,22 @@ Nov-2018: Phtiv flipped from RES to ENL (again...). He wanted to be able to use 
 
 2019-06-21: QuanticPotato, down in South America, heard about the project and wanted to help out. July 1, 2019, the first auto-draw, Multimax, was incorporated. QuanticPotato also worked hard to take the monolithic code and modularize it, and wrote the first gulp/webpack build system.
 
+[...]
+
+2020-06-08 : A wild Wasabee join link has been shared in a french Telegram group. That's where fisher01 discovered the existence of Wasabee. That's only another start point.
+
+somewhere between previous and next dates : The legacy mobile app has been abandoned earlier, an Android version created with Flutter is on the Play Store, but the iOS version is inexistant. The application isn't planned to get new updates. I (fisher01) already used the legacy app and it's a really useful tool. At this point, I was thinking about starting a new version from scratch, which would be available on both Android and iOS. IT would'nt be hard since my fulltime job is to develop and maintain mobile apps.
+
+2020-07-21 : 
+fisher01 - Sébastien [Lyon 🇫🇷 | Recursed ENL], [21/07/2020 07:57]
+Hello 👋
+I can be your wasabee mobile app dev, I work with Xamarin so it'll be from scratch
+
+deviousness (Scot 🐢 D/FW Ԙ14), [21/07/2020 08:35]
+Very cool. What do you need from me to get started?
+
+2020-09-08 : The Mobile App General Chat group has been created and shared to the community. That's where the new mobile app history began.
+
+[...]
+
 [more to come]
