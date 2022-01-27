@@ -1,0 +1,16 @@
+The Wasabee community is Amazing.
+
+Listed below are some of the IITC Plugins which leverage the Wasabee
+
+***
+### Wasabee Key Sync
+This allows you to Sync the keys in your inventory to your Wasabee Operations.  
+[Download](https://le-jeu.github.io/iitc-plugins/wkeys.user.js)
+
+### Wasabee: Mark Portals Not Captured
+Automark Portals to Capture for Pioneer Badge
+[Download](https://www.indievisible.org/iitc-plugins/pioneer.meta.js)
+
+### Wasabee: Find Farms
+Automark Farms
+[Download](https://www.indievisible.org/iitc-plugins/wasabee-farms.meta.js)
