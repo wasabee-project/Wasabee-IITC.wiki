@@ -1,6 +1,14 @@
-Before doing anything else, first make sure your agents have logged into the Wasabee server you are using for your op and can see data in their profile.
+# Problem: Agent names are being displayed as UnverifiedAgent_{numbers}
 
-If that's working, move on to other steps. 
+# Best solution:
+Have the agents in question verify their identity with the Niantic community
 
-Almost always, this error is caused by privacy settings on enlightened rocks. So if your agent can see their wasabee profile and aren't getting errors when logging in to the Wasabee server, have them log into their account on Enlightened Rocks and set everything to yes. 
+# Other good solutions:
+Make sure the agents are registered at V and Rocks and their information there is not set to hidden/private.
 
+# Background
+Niantic does not provide a way for third-parties like Wasabee to get a person's Ingress agent name for a google ID (or any other identifier). Wasabee doesn't "just know" who an agent is.
+
+If an agent has done the Wasabee verification with the Niantic community system, we always trust that information.
+
+Otherwise, to resolve a person's google ID to an Ingress name, wasabee searches [v.enl.one and enlightened.rocks](https://github.com/wasabee-project/Wasabee-IITC/wiki/Wasabee,-v.enl.one-and-enl.rocks) to see if the agent is already known to the ENL communities. If the google ID is linked at either one, wasabee uses that information to determine how to display the agent's name.
