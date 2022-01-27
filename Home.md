@@ -102,6 +102,9 @@ Button | Name | Description
 
 - [Firebase real-time updates](https://github.com/wasabee-project/Wasabee-IITC/wiki/Wasabee-and-Firebase-Cloud-Messaging)
 
+- Associated Plugins
+  - [Here](https://github.com/wasabee-project/Wasabee-IITC/wiki/Wasabee-Associated-Plugins) is where a list of plugins are which work with Wasabee and IITC
+
 ## Niantic TOS and Wasabee
 
 Overall information is [Here](https://github.com/wasabee-project/Wasabee-IITC/wiki/Niantic-TOS-and-Wasabee). Anything within Wasabee which may come under scrutiny vs the TOS will be referenced in those Specific areas, and full explanations to current actual processes will be included.
