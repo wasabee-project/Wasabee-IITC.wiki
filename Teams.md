@@ -1,12 +1,13 @@
 # Overview
 
-Teams are the wasabee way of controlling access to resources. To allow other agents to see an operation's map and plan, they need to be on a team that has been given [permission](https://github.com/wasabee-project/Wasabee-IITC/wiki/Operation-Permissions) to access the operation.
+Teams are the wasabee way of controlling access to resources. To allow other agents to see an operation's map and plan, the agents need to be on a team that has been _given [permission](https://github.com/wasabee-project/Wasabee-IITC/wiki/Operation-Permissions) to access the operation._
 
-Teams also control access to agent location data. Agents control which teams can see their location on a per-team basis.
+Teams also control access to agent location data. **Agents control which teams can see their location on a per-team basis.**
 
-Agents are added to teams, teams are given permissions to operations. Agents share location with teams.
+_**Agents are added to teams, teams are given permissions to operations. Agents share location with teams.**_
 
 # Description
+[This section isn't in a helpful style, too much prose not enough 'get to the point']
 
 Everyone knows what a team is, but most people don't feel they need a team just to have people be part of an op. This is true in practice, however Wasabee requires teams if the OP creator wants other people to be able to see, edit, or read the op. 
 
@@ -40,7 +41,7 @@ On the Wasabee-IITC interface, once you click manage, you can Add an agent, remo
 
 ***
 
-Both interfaces essentially allow you to do exactly the same thing to the team, but one has all the options on a single menu, the other has various things on different tabs.
+Both interfaces allow you to do exactly the same thing to the team, but one has all the options on a single menu, the other has various things on different tabs.
 
 If you don't have a team, choose Teams and then find New Team (Wasabee-IITC) or Create new team (WebUI). For both interfaces, just enter the team name you want to use and either click OK or New Team.
 
