@@ -7,7 +7,7 @@ Have the agent in question verify their identity with the Niantic community usin
 Make sure the agent is registered at [V and/or Rocks](https://github.com/wasabee-project/Wasabee-IITC/wiki/Wasabee,-v.enl.one-and-enl.rocks) and their information there is not set to hidden/private.
 
 # Background
-Niantic does not provide a way for third-parties like Wasabee to get a person's Ingress agent name for a google ID (or any other identifier). Wasabee doesn't "just know" who an agent is. To display an agent's name, wasabee must have some mechanism of determining what to display. Currently there are 3 trusted sources of information: The Niantic Community system, V and Rocks. 
+Niantic does not provide a way for third-parties like Wasabee to get a person's Ingress agent name for a google ID (or any other identifier). Wasabee doesn't "just know" who an agent is. To display an agent's name, wasabee must have some mechanism of determining what to display. Currently there are 3 trusted sources of information: The Niantic Community system, V and Rocks. If the agent also uses the Wasabee-IITC plugin and logs in, wasabee might know the agent name. This is only used if the other sources do not have data.
 
 If an agent has done the Wasabee verification with the Niantic community system, wasabee uses that information.
 
