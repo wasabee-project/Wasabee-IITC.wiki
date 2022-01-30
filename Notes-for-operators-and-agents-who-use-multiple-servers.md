@@ -14,7 +14,7 @@ If you use multiple servers, do not assume that other agents use the same set of
 
 # There are 3rd-party/private servers
 
-In addition to the three "official" servers, there is a "usually active" test server and a "sometimes active" development server. There are also servers not run by the Wasabee team, and for special events, additional servers can be activated.
+In addition to the three "official" servers, there is a "usually active" test server and a "sometimes active" development server. There are also servers not run by the Wasabee team. For special events, additional servers can be activated.
 
 # (*) Some data is actually shared between some servers
 
