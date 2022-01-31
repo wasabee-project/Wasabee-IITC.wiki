@@ -1,7 +1,7 @@
 # Problem: Agent names are being displayed as UnverifiedAgent_{numbers}
 
 # Best solution:
-Have the agent in question verify their identity with the Niantic community using Wasabee-WebUI or Wasabee-Mobile
+Have the agent in question [verify their identity](https://github.com/wasabee-project/Wasabee-IITC/wiki/Wasabee-Niantic-Community-Verification) with the Niantic community using Wasabee-WebUI or Wasabee-Mobile
 
 # Other good solutions:
 Make sure the agent is registered at [V and/or Rocks](https://github.com/wasabee-project/Wasabee-IITC/wiki/Wasabee,-v.enl.one-and-enl.rocks) and their information there is not set to hidden/private.
