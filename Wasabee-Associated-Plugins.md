@@ -9,8 +9,8 @@ This allows you to Sync the keys in your inventory to your Wasabee Operations.
 
 ### Wasabee: Mark Portals Not Captured
 Automark Portals to Capture for Pioneer Badge
-[Download](https://www.indievisible.org/iitc-plugins/pioneer.meta.js)
+[Download](https://www.indievisible.org/iitc-plugins/pioneer.user.js)
 
 ### Wasabee: Find Farms
 Automark Farms
-[Download](https://www.indievisible.org/iitc-plugins/wasabee-farms.meta.js)
+[Download](https://www.indievisible.org/iitc-plugins/wasabee-farms.user.js)
