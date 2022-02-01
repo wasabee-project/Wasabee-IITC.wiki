@@ -20,8 +20,7 @@ Technically it assures us that at least one person who controls a given Google a
 ## Using the Wasabee-Mobile App
 
 1. Log in the mobile app
-2. You should be prompted with the "Agent Community Verification" program (if you didn't ticked the "Don't show again" thing)
-If you did, go to your profile, and click on "Link Ingress account" button
+2. You should be prompted with the "Agent Community Verification" program (if you didn't ticked the "Don't show again" thing). If you did, go to your profile, and click on "Link Ingress account" button
 3. Follow the step-by step guide in-app
 
 Just in case, here is what you have to do:
