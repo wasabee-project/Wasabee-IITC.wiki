@@ -14,11 +14,22 @@ Technically it assures us that at least one person who controls a given Google a
 3. Put in your Ingress agent name (using the exact spelling and capitalization as in-game!) 
 4. Click the "Get Proof" button.
 5. Copy the entire block generated
-6. Post that block at the [Niantic Community's Activity feed](https://community.ingress.com/en/activity)
+6. Post that block at the [Ingress Community's Activity feed](https://community.ingress.com/en/activity)
 7. Switch back to the WebUI and click the "Verify activity post" button.
 
 ## Using the Wasabee-Mobile App
-(TBD)
+
+1. Log in the mobile app
+2. You should be prompted with the "Agent Community Verification" program (if you didn't ticked the "Don't show again" thing)
+2b. If you did, go to your profile, and click on "Link Ingress account" button
+3. Follow the step-by step guide in-app
+
+Just in case, here is what you have to do:
+1. Fill in your agent name (using the exact spelling and capitalization as in-game!)
+2. Copy the token
+3. Open the Ingress Community's Activity feed with the button and post the token
+4. Go back to the app and click on "Verify me"
+5. If all is good, the app will tell you that your profile is now displaying a '🐝' next to your Agent name
 
 # Background and History
 
