@@ -14,7 +14,7 @@ Technically it assures us that at least one person who controls a given Google a
 3. Put in your Ingress agent name (using the exact spelling and capitalization as in-game!) 
 4. Click the "Get Proof" button.
 5. Copy the entire block generated
-6. Post that block at the Niantic Community
+6. Post that block at the [Niantic Community's Activity feed](https://community.ingress.com/en/activity)
 7. Switch back to the WebUI and click the "Verify activity post" button.
 
 ## Using the Wasabee-Mobile App
@@ -26,15 +26,15 @@ In January 2022 we noticed that many people were posting short codes to the Nian
 
 # I was told **never** to post an API key or Security Token
 
-Yes. That's true. The verification token isn't either of those things. Because of how the values in the token are encoded, it can't be used to log in anywhere. The token is designed to be posted publicly. You can paste the token into [the jwt.io debugger](https://jwt.io/) and see its contents. It has the name you are claiming to be and your google ID (not a protected value; many google APIs expose the publicly).
+Yes. That's true. The verification token isn't either of those things. Because of how the values in the token are encoded, it can't be used to log in anywhere. The token is designed to be posted publicly. You can paste the token into [the jwt.io debugger](https://jwt.io/) and see its contents. It has the name you are claiming to be and your google ID (not a protected value; many google APIs expose this publicly).
 
-# Can I delete the post after verification
+# Can I delete the post after verification?
 
 Yes. Once you are verified, you can safely delete it.
 
 # How secure is this?
 
-It gives us a strong assurance that person who controls the Google ID used to generate the token is the same person who controls the Niantic Community account. If people are sharing either account, or if someone forgets to log out of one of the accounts from a public terminal, then it could be tricked. But, if you are forgetting to log out of a public terminal, then your Ingress account is probably your least worry.
+It gives us a strong assurance that the person who controls the Google ID used to generate the token is the same person who controls the Niantic Community account. If people are sharing either account, or if someone forgets to log out of one of the accounts from a public terminal, then it could be tricked. But, if you are forgetting to log out of a public terminal, then your Ingress account is probably your least worry.
 
 # Booya! I changed the values in jwt.io and am going to post the modified token!
 
