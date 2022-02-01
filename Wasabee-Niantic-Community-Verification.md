@@ -33,7 +33,7 @@ Just in case, here is what you have to do:
 
 # Background and History
 
-In January 2022 we noticed that many people were posting short codes to the Niantic Community and figured out that this was to verify people at Banergress. Wasabee-Mobile lead fisher01 prompted the dev team to build a similar solution. Wasabee-Server lead, deviousness, thought it was a dumb idea. fisher01 and Wasabee-IITC chief, LeJeu convinced him otherwise. Within 48 hours the team had built a solution modeled on Bannergress's good idea, but made even more secure by the use of strong cryptographic signatures.
+In December 2021, we noticed that many people were posting short codes to the Niantic Community and figured out that this was to verify people at Banergress. Wasabee-Mobile lead fisher01 prompted the dev team to build a similar solution. Wasabee-Server lead, deviousness, thought it was a dumb idea. fisher01 and Wasabee-IITC chief, LeJeu convinced him otherwise. Within 48 hours the team had built a solution modeled on Bannergress's good idea, but made even more secure by the use of strong cryptographic signatures.
 
 # I was told **never** to post an API key or Security Token
 
