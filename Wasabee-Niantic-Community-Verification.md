@@ -36,7 +36,7 @@ In December 2021, we noticed that many people were posting short codes to the Ni
 
 # I was told **never** to post an API key or Security Token
 
-Yes. That's true. The verification token isn't either of those things. Because of how the values in the token are encoded, it can't be used to log in anywhere. The token is designed to be posted publicly. You can paste the token into [the jwt.io debugger](https://jwt.io/) and see its contents. It has the name you are claiming to be and your google ID (not a protected value; many google APIs expose this publicly).
+Yes. That's true. The verification token isn't either of those things. Because of how the values in the token are encoded, it can't be used to log in anywhere. The token is designed to be posted publicly. You can paste the token into [the jwt.io debugger](https://jwt.io/) or (jwt.ms)[https://jwt.ms] and see its contents. It has the name you are claiming to be and your google ID (not a protected value; many google APIs expose this publicly).
 
 # Can I delete the post after verification?
 
