@@ -46,6 +46,10 @@ Yes. Once you are verified, you can safely delete it.
 
 It gives us a strong assurance that the person who controls the Google ID used to generate the token is the same person who controls the Niantic Community account. If people are sharing either account, or if someone forgets to log out of one of the accounts from a public terminal, then it could be tricked. But, if you are forgetting to log out of a public terminal, then your Ingress account is probably your least worry.
 
+# Are there any potential drawbacks to this?
+
+Yes. In theory a third-party could also read the tokens to develop a list of known Wasabee users by their IGN and GID. That is, RES could use this info to know that you are ENL. 
+
 # Booya! I changed the values in jwt.io and am going to post the modified token!
 
 OK, good luck with that. I won't try to explain cryptographic signatures to you.
