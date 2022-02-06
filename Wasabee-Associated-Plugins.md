@@ -15,3 +15,7 @@ As of current version, Visited is the only option.  May have Visited and Scouted
 ### Wasabee: Find Farms
 Automark Farms
 [Download](https://www.indievisible.org/iitc-plugins/wasabee-farms.user.js)
+
+### Wasabee:Kureze Phase2 Automark
+Automarks portals for Kureze Phase2
+[Download](https://github.com/SebastienForay/Wasabee-IITC-Plugins/blob/main/KurezeEffect-Phase2/wb-kureze-p2.user.js)
