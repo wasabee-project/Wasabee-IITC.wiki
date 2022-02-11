@@ -21,4 +21,4 @@ Automark Farms
 
 ### Wasabee:Kureze Phase2 Automark
 Automarks portals for Kureze Phase2
-[Download](https://github.com/SebastienForay/Wasabee-IITC-Plugins/blob/main/KurezeEffect-Phase2/wb-kureze-p2.user.js)
+[Download](https://github.com/SebastienForay/Wasabee-IITC-Plugins/raw/main/KurezeEffect-Phase2/wb-kureze-p2.user.js)
