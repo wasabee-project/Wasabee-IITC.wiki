@@ -52,7 +52,7 @@ Button | Name | Description
 
 - Autodraws
   - Multimax (Maximize Layers/MU from two anchors)
-  - Fan Field (Maximize Fields/AP)[https://www.youtube.com/watch?v=C97xCtswH2E]
+  - Fan Field [(Maximize Fields/AP)](https://www.youtube.com/watch?v=C97xCtswH2E)
   - Starburst
   - Onion (Maximize Annoyance/Difficulty to kill)
   - Homogeneous Field [(Uniform Multilayer)](https://www.youtube.com/watch?v=OvxD-iMgVPM)
