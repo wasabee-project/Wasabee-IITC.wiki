@@ -48,12 +48,17 @@ Button | Name | Description
 # Basic Usage
 
 
-- Drawing fields using [Quick Draw Layers](Quick-Draw), covering modes to toggle between anchor-spine / link mode and seeing visual link guides.
+- Drawing fields using [Quick Draw Layers](Quick-Draw), covering modes to toggle between anchor-spine / link mode and seeing visual link guides. Or the link dialog if you are a recovered smurf used to reswue
 
 - Autodraws
-  - various types
-  - how to use madrid
-  - the link dialog if you are a recovered smurf used to reswue
+  - Multimax (Maximize Layers/MU from two anchors)
+  - Fan Field (Maximize Fields/AP)[https://www.youtube.com/watch?v=C97xCtswH2E]
+  - Starburst
+  - Onion (Maximize Annoyance/Difficulty to kill)
+  - Homogeneous Field [(Uniform Multilayer)](https://www.youtube.com/watch?v=OvxD-iMgVPM)
+  - Madrid Protocol (Multimax, but from every anchor)
+  - Save Links
+  - Flip flop
 
 - Blockers
   - cached / reset
