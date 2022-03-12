@@ -16,7 +16,7 @@ Markers and drawn links - double check to make sure they have been added to the 
 
 If a drawn link goes from one zone to another, it will always be set to the zone it's thrown from.
 
-Drawing Geographic Zones
+# Drawing Geographic Zones
 
 op settings dialog, zones button.
 
