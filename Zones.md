@@ -16,6 +16,17 @@ Markers and drawn links - double check to make sure they have been added to the 
 
 If a drawn link goes from one zone to another, it will always be set to the zone it's thrown from.
 
+Drawing Geographic Zones
+
+op settings dialog, zones button.
+
+Add each logical zones, give each a name and color.
+Click the pencil icon, click points at the edge of of the zone. One point will put a marker, two will draw a line, 3 or more and it draws a closed polygon (order matters!)
+Click the stop sign (replaced the pencil) to finish your polygon.
+Click the eraser/gummi to erase the geographic zone (and start over if you need)
+
+There is no edit. just erase and re-do.
+
 # Example Image
 
 ![Zones](https://raw.githubusercontent.com/wiki/wasabee-project/Wasabee-IITC/images/zone%20color.png)
