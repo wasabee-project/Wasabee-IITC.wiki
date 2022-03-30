@@ -11,6 +11,10 @@ This allows you to Sync the keys in your inventory to your Wasabee Operations.
 Automark Portals to Capture for Pioneer Badge. [Download](https://www.indievisible.org/iitc-plugins/pioneer.user.js).
 As of current version, Captured is the only option. This plugin is primarily intended to be an example of how to write IITC-Plugins that work with Wasabee data.
 
+### Wasabee:Solid Links
+Use solid links instead of the dashed ones for Wasabee draws.  
+[Download](https://gist.github.com/le-jeu/2e0371af5b72f26806a43949049ab0d0/raw/c0c0dbb24869b24bb5de4013d59c3c66475ae176/solid-link-wasabee-skin.user.js)
+
 ### Wasabee: Find Farms
 Automark Farms (Simple)
 [Download](https://www.indievisible.org/iitc-plugins/wasabee-farms.user.js)
