@@ -19,6 +19,11 @@ Automark Farms
 
 **[Updated Version](https://files.snyx.dk/Ingress/IITC-Plugin-Wasabee-Farm-Finder.user.js)**
 
-### Wasabee:Kureze Phase2 Automark
-Automarks portals for Kureze Phase2
-[Download](https://github.com/SebastienForay/Wasabee-IITC-Plugins/raw/main/KurezeEffect-Phase2/wb-kureze-p2.user.js)
+### Wasabee: Kythera
+Automarks portals for Kythera
+[Download](https://github.com/SebastienForay/Wasabee-IITC-Plugins/raw/main/Kythera/wb-kythera.user.js)
+
+## Outdated plugins
+### Wasabee: Kureze Effect
+Automarks portals for Kureze Effect
+[Download](https://github.com/SebastienForay/Wasabee-IITC-Plugins/raw/main/KurezeEffect/wb-kureze.user.js)
