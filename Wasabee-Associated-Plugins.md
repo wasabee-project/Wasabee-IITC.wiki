@@ -14,10 +14,11 @@ Automark Portals to Capture for Pioneer Badge
 As of current version, Visited is the only option.  May have Visited and Scouted eventually
 
 ### Wasabee: Find Farms
-Automark Farms
+Automark Farms (Simple)
 [Download](https://www.indievisible.org/iitc-plugins/wasabee-farms.user.js)
 
-**[Updated Version](https://files.snyx.dk/Ingress/IITC-Plugin-Wasabee-Farm-Finder.user.js)**
+Automark Farms (Advanced)
+[Download](https://files.snyx.dk/Ingress/IITC-Plugin-Wasabee-Farm-Finder.user.js)
 
 ### Wasabee: Kythera
 Automarks portals for Kythera
