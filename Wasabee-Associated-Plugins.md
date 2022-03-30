@@ -8,7 +8,7 @@ This allows you to Sync the keys in your inventory to your Wasabee Operations.
 [Download](https://le-jeu.github.io/iitc-plugins/wkeys.user.js)
 
 ### Wasabee: Mark Portals Not Captured
-Automark Portals to Capture for Pioneer Badge [Download](https://www.indievisible.org/iitc-plugins/pioneer.user.js)
+Automark Portals to Capture for Pioneer Badge. [Download](https://www.indievisible.org/iitc-plugins/pioneer.user.js).
 As of current version, Captured is the only option. This plugin is primarily intended to be an example of how to write IITC-Plugins that work with Wasabee data.
 
 ### Wasabee: Find Farms
