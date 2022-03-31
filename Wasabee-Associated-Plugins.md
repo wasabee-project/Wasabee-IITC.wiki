@@ -6,6 +6,14 @@ Listed below are some of the IITC Plugins which leverage the Wasabee
 ### Wasabee Key Sync
 This allows you to Sync the keys in your inventory to your Wasabee Operations.  
 [Download](https://le-jeu.github.io/iitc-plugins/wkeys.user.js)
+To use:
+1. Menu on Right side, Select Inventory (And Update if it doesn't automatically)
+2. Menu on Right side, Select WKeys Sync
+3. Click Refresh (This loads all Portals with keys from inventory)
+4. Select "Select Op Portals Only"  ~ OR ~ Manually select the portals to be synced.  
+5. Select "Sync to Op Keys" to sync the selected keys to the Current Operation only
+5. Select "Sync to D-Keys" to sync to your "Available Defense Keys" that you have shared with other agents.  
+6. Verify the correct data in the Keys list in Wasabee for the operation.  
 
 ### Wasabee: Mark Portals Not Captured
 Automark Portals to Capture for Pioneer Badge. [Download](https://www.indievisible.org/iitc-plugins/pioneer.user.js).
