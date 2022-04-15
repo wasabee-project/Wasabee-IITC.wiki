@@ -38,6 +38,10 @@ In December 2021, we noticed that many people were posting short codes to the Ni
 
 Yes. That's true. The verification token isn't either of those things. Because of how the values in the token are encoded, it can't be used to log in anywhere. The token is designed to be posted publicly. You can paste the token into [the jwt.io debugger](https://jwt.io/) or [jwt.ms](https://jwt.ms) and see its contents. It has the name you are claiming to be and your google ID (not a protected value; many google APIs expose this publicly).
 
+# This leaks Google IDs (GIDs)!
+
+Yes. GIDs are not secure/private values. There is no reason to hide your GID since Google exposes it in many of its APIs.
+
 # Can I delete the post after verification?
 
 Yes. Once you are verified, you can safely delete it.
