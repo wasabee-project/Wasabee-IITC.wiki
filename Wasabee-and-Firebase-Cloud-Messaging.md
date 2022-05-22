@@ -14,6 +14,8 @@ The Wasabee-Server software sends FCM messages to the various clients (Wasabee-I
 * An operation is deleted (sent to all agents, on all federated servers)
 * An operator sends a target or marker assignment to an agent (single agent)
 
+To enable FCM visit [Here](https://cdn2.wasabee.rocks/iitcplugin/firebase/)
+
 # Advantages of using a client that supports FCM
 
 * Real-time update of agent location (it's like magic)
