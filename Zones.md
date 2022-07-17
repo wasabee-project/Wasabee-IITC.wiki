@@ -16,6 +16,9 @@ Markers and drawn links - double check to make sure they have been added to the 
 
 If a drawn link goes from one zone to another, it will always be set to the zone it's thrown from.
 
+# Restricting who can see a zone
+Zones can be restricted to just the members of a team if you would like. Of course, the team must be assigned to the OP for this to function. In order to restrict a zone to a team first access operation settings on the OP menu, then pick the team, the role, the zone, and then hit add.
+
 # Drawing Geographic Zones
 
 op settings dialog, zones button.
