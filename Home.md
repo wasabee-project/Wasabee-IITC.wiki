@@ -65,7 +65,7 @@ Button | Name | Description
   - self-block detection
   - disabling blocker layer for performance
 
-- [Easily Fixing Drawing Mistakes] (https://github.com/wasabee-project/Wasabee-IITC/wiki/Solving-OP-Design-Problems---How-To-Easily-Fix-What-You-Just-Messed-Up)
+- [Easily Fixing Drawing Mistakes](https://github.com/wasabee-project/Wasabee-IITC/wiki/Solving-OP-Design-Problems---How-To-Easily-Fix-What-You-Just-Messed-Up)
 
 - [Setting Link Color](Changing-Link-Color)
 
