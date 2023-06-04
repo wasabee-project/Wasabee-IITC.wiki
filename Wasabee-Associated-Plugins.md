@@ -18,6 +18,7 @@ To use:
 ### Wasabee: Mark Portals Not Captured
 Automark Portals to Capture for Pioneer Badge. [Download](https://www.indievisible.org/iitc-plugins/pioneer.user.js).
 As of current version, Captured is the only option. This plugin is primarily intended to be an example of how to write IITC-Plugins that work with Wasabee data.
+Fixed version which looks for not captured instead of not visited: [Download](https://github.com/SebastienForay/Wasabee-IITC-Plugins/raw/main/Pioneer/wb-pioneer.user.js)
 
 ### Wasabee:Solid Links
 Use solid links instead of the dashed ones for Wasabee draws.  
@@ -30,11 +31,11 @@ Automark Farms (Simple)
 Automark Farms (Advanced)
 [Download](https://files.snyx.dk/Ingress/IITC-Plugin-Wasabee-Farm-Finder.user.js)
 
-### Wasabee: Kythera
-Automarks portals for Kythera
-[Download](https://github.com/SebastienForay/Wasabee-IITC-Plugins/raw/main/Kythera/wb-kythera.user.js)
-
 ## Outdated plugins
 ### Wasabee: Kureze Effect
 Automarks portals for Kureze Effect
 [Download](https://github.com/SebastienForay/Wasabee-IITC-Plugins/raw/main/KurezeEffect/wb-kureze.user.js)
+
+### Wasabee: Kythera
+Automarks portals for Kythera
+[Download](https://github.com/SebastienForay/Wasabee-IITC-Plugins/raw/main/Kythera/wb-kythera.user.js)
