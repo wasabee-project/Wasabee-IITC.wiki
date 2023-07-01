@@ -32,6 +32,14 @@ Automark Farms (Simple)
 Automark Farms (Advanced)
 [Download](https://files.snyx.dk/Ingress/IITC-Plugin-Wasabee-Farm-Finder.user.js)
 
+### Wasabee Auto Markers
+Mark portals with Wasabee markers based on user defined rules - portal faction and level, deployed mods, portal history or posibility to deploy mods or resonators.
+
+![image](https://github.com/wasabee-project/Wasabee-IITC/assets/9021449/450a9aab-d371-490b-9dbd-530081e948f7) &nbsp; ![image](https://github.com/wasabee-project/Wasabee-IITC/assets/9021449/6809828b-c877-407d-b3f6-04939b91bb1a)
+
+
+[Download](https://github.com/xscreach/iitc-plugins/raw/master/releases/prod/wasabeeMarkers.user.js)
+
 ## Outdated plugins
 ### Wasabee: Kureze Effect
 Automarks portals for Kureze Effect
